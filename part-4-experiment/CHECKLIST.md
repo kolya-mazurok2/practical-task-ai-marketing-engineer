@@ -23,15 +23,15 @@ Marks: `[x]` done and checked · `[ ]` open · **owner** = the owner does it.
 
 - [x] The owner's draft framed as answer 4.1 in ANSWERS.md: one numbered sequence of what, why and how, with the owner's questions and answers kept ("it should be 1 logical sequence", "briefly explain what why and how"). Added to the draft:
   1. The facts of what we saw, quoted from the page.
-  2. The test runs on the legal page.
-  3. The events, the main metric and the hours.
+  2. The Bass diffusion line, worded by us.
+  The test place, the metrics and the hours are the owner's.
 - [x] What we saw.
 - [x] Our hypothesis.
 - [x] What we would build.
 - [x] Which events we would track to measure it.
 - [x] How many hours it would take with AI.
 - [x] **owner** The first pain of a lawyer: quality. The owner: "i answerd myself to show how i think. keep it".
-- [ ] **owner** Answer 4.1 read and approved.
+- [x] **owner** Answer 4.1 read and approved: "record", 2026-12-09.
 - [ ] **owner** Answer 4.1 pasted into the work sample form.
 
 ## Next

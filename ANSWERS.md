@@ -84,7 +84,7 @@ Not yet known.
 
 ### 3.1 Each cause of the mismatch, which number it affects, and how you would fix it. Then: how would you check that your fix worked?
 
-**State:** [~] second version: the owner's draft with the review points applied; the owner reads it before pasting
+**State:** [x] approved by the owner on 2026-12-09; the owner pastes it into the form
 
 ```
 In short
@@ -129,22 +129,22 @@ The objective is that each system accurately measures what it is supposed to mea
 
 ### 4.1 One experiment for doctranslator.com: what you saw, hypothesis, what you would build, events to track, hours with AI.
 
-**State:** [~] built from the owner's draft and checked against doctranslator.com on 2026-12-09; the owner reads it before pasting
+**State:** [x] built from the owner's draft, checked against doctranslator.com and approved by the owner ("record") on 2026-12-09
 
 ```
-1. What I saw. On doctranslator.com the first screen sells the tool and the functional job. The h1 is "DocTranslator", the text says "Translate PDFs, Word files, spreadsheets and scans into 108 languages", and the main element is an upload box. The legal page has the same hero. The 5 reviews are signed "Customer". There is no video.
+1. What I saw. On doctranslator.com the first screen sells the tool and the functional job. The h1 is "DocTranslator", the text says "Translate PDFs, Word files, spreadsheets and scans into 108 languages", and the main element is an upload box. The 5 reviews are signed "Customer". There is no video.
 
-2. Why. People are led by emotional and social jobs, and they buy the outcome. So who is the audience? A lawyer. What problem do I have as a lawyer? I want to translate a contract, but the translation is not precise and its quality is low. What hurts most, quality or speed? Quality.
+2. Why. People are led by emotional and social jobs, and they buy the outcome. So who is the audience? A lawyer. What problem do I have as a lawyer? I want to translate a document, but the translation is not precise and its quality is low. What hurts most, quality or speed? Quality.
 
-3. How. People follow people: in the Bass diffusion model, imitation of earlier adopters drives more adoption than outside messages do. So to sell to a lawyer, I show another lawyer who fixed this problem. And I show the process with its outcome in place of the tool, as Weglot does in its hero.
+3. How. People follow people, as the Bass diffusion model explains: imitation of earlier adopters drives more adoption than outside messages do. So to sell to a lawyer, I show another lawyer who fixed this problem. And I show the process with its outcome in place of the tool, as Weglot does in its hero.
 
-4. Hypothesis. If visitors of the legal page see a short video of a lawyer who translates a contract and gets a precise result, in place of the upload box, more of them will sign up and translate a first document.
+4. Hypothesis. If first-time visitors see a short video of a lawyer who translates a document and gets a precise result, in place of the upload box, more of them will move to the next step.
 
-5. What I would build. An A/B test on the legal page. A: the current hero. B: the video, the lawyer's name and firm with one line about the problem, and the same button.
+5. What I would build. An A/B test in the hero block: B replaces the upload tool with a video that showcases the outcome of the product.
 
-6. Events. experiment_view, video_progress, cta_click, sign_up (sent after the backend confirms the account), translation_complete and purchase, each with the variant. Main metric: sign_up per experiment_view.
+6. Events. Primary metric: conversion into the next step. Secondary metric: video engagement, how long visitors watch the video. Guardrail: conversion into paid.
 
-7. Hours with AI. About 8, plus a 30-minute call to record the lawyer.
+7. Hours with AI. About 2 with the tools I know, including the GA4 check, the test setup in GrowthBook and the code.
 ```
 
 ### 5.1 A link to something you built that is live now, and what exactly your part was.
