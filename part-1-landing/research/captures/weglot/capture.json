@@ -1,0 +1,416 @@
+{
+  "name": "weglot",
+  "url": "https://www.weglot.com/",
+  "viewports": [
+    {
+      "viewport": "desktop",
+      "width": 1440,
+      "status": 200,
+      "final_url": "https://www.weglot.com/",
+      "first_screen_media": [
+        {
+          "kind": "img",
+          "src": "https://axeptio.imgix.net/2021/07/c69f63c3-2d2d-49ec-ab23-1c592ad22189.png?auto=format&fit=crop&w=96&h=37&dpr=1",
+          "alt": "",
+          "natural": [
+            96,
+            37
+          ],
+          "box": {
+            "x": 324,
+            "y": 597,
+            "w": 96,
+            "h": 37
+          },
+          "loading": "lazy",
+          "fetchpriority": null
+        },
+        {
+          "kind": "img",
+          "src": "https://cdn.prod.website-files.com/677bd20abddfbf90ef7a01bb/678640efd4d181f55a374fd9_weglot%20logo.svg",
+          "alt": "weglot logo",
+          "natural": [
+            122,
+            24
+          ],
+          "box": {
+            "x": 40,
+            "y": 25,
+            "w": 117,
+            "h": 23
+          },
+          "loading": "lazy",
+          "fetchpriority": null
+        },
+        {
+          "kind": "img",
+          "src": "https://cdn.prod.website-files.com/677bd20abddfbf90ef7a01bb/6786438aa08bc05b3b8c28bc_Vector.svg",
+          "alt": "Arrow down",
+          "natural": [
+            11,
+            6
+          ],
+          "box": {
+            "x": 237,
+            "y": 27,
+            "w": 12,
+            "h": 12
+          },
+          "loading": "lazy",
+          "fetchpriority": null
+        },
+        {
+          "kind": "img",
+          "src": "https://cdn.prod.website-files.com/677bd20abddfbf90ef7a01bb/677bd20abddfbf90ef7a01c8_Vector.svg",
+          "alt": "arrow navbar\n",
+          "natural": [
+            8,
+            5
+          ],
+          "box": {
+            "x": 395,
+            "y": 32,
+            "w": 11,
+            "h": 7
+          },
+          "loading": "lazy",
+          "fetchpriority": null
+        },
+        {
+          "kind": "img",
+          "src": "https://cdn.prod.website-files.com/677bd20abddfbf90ef7a01bb/677bd20abddfbf90ef7a01c8_Vector.svg",
+          "alt": "arrow navbar\n",
+          "natural": [
+            8,
+            5
+          ],
+          "box": {
+            "x": 512,
+            "y": 32,
+            "w": 11,
+            "h": 7
+          },
+          "loading": "lazy",
+          "fetchpriority": null
+        },
+        {
+          "kind": "img",
+          "src": "https://cdn.prod.website-files.com/677bd20abddfbf90ef7a01bb/677bd20abddfbf90ef7a01c8_Vector.svg",
+          "alt": "arrow navbar\n",
+          "natural": [
+            8,
+            5
+          ],
+          "box": {
+            "x": 678,
+            "y": 32,
+            "w": 11,
+            "h": 7
+          },
+          "loading": "lazy",
+          "fetchpriority": null
+        },
+        {
+          "kind": "img",
+          "src": "https://cdn.prod.website-files.com/677bd20abddfbf90ef7a01bb/677bd20abddfbf90ef7a01c8_Vector.svg",
+          "alt": "arrow navbar\n",
+          "natural": [
+            8,
+            5
+          ],
+          "box": {
+            "x": 787,
+            "y": 32,
+            "w": 11,
+            "h": 7
+          },
+          "loading": "lazy",
+          "fetchpriority": null
+        },
+        {
+          "kind": "img",
+          "src": "https://cdn.prod.website-files.com/677bd20abddfbf90ef7a01bb/6a4243293fc1e248a548a3d8_Gradient.svg",
+          "alt": "",
+          "natural": [
+            1905,
+            1905
+          ],
+          "box": {
+            "x": 662,
+            "y": 367,
+            "w": 1440,
+            "h": 1440
+          },
+          "loading": "eager",
+          "fetchpriority": null
+        },
+        {
+          "kind": "div",
+          "src": "https://cdn.prod.website-files.com/677bd20abddfbf90ef7a01bb/679a0b52dcad69347e93562b_6733188b6bfb971ed6942b4f_Weglot_Anim.lottie",
+          "box": {
+            "x": 732,
+            "y": 97,
+            "w": 651,
+            "h": 628
+          }
+        },
+        {
+          "kind": "inline-svg",
+          "box": {
+            "x": 732,
+            "y": 97,
+            "w": 651,
+            "h": 620
+          }
+        }
+      ],
+      "page_height": 9352,
+      "horizontal_overflow": false
+    },
+    {
+      "viewport": "mobile",
+      "width": 390,
+      "status": 200,
+      "final_url": "https://www.weglot.com/",
+      "first_screen_media": [
+        {
+          "kind": "img",
+          "src": "https://axeptio.imgix.net/2021/07/c69f63c3-2d2d-49ec-ab23-1c592ad22189.png?auto=format&fit=crop&w=96&h=37&dpr=2",
+          "alt": "",
+          "natural": [
+            96,
+            37
+          ],
+          "box": {
+            "x": 274,
+            "y": 602,
+            "w": 96,
+            "h": 37
+          },
+          "loading": "lazy",
+          "fetchpriority": null
+        },
+        {
+          "kind": "img",
+          "src": "https://cdn.prod.website-files.com/677bd20abddfbf90ef7a01bb/678640efd4d181f55a374fd9_weglot%20logo.svg",
+          "alt": "weglot logo",
+          "natural": [
+            122,
+            24
+          ],
+          "box": {
+            "x": 24,
+            "y": 30,
+            "w": 117,
+            "h": 23
+          },
+          "loading": "lazy",
+          "fetchpriority": null
+        },
+        {
+          "kind": "img",
+          "src": "https://cdn.prod.website-files.com/677bd20abddfbf90ef7a01bb/6786438aa08bc05b3b8c28bc_Vector.svg",
+          "alt": "Arrow down",
+          "natural": [
+            11,
+            6
+          ],
+          "box": {
+            "x": 193,
+            "y": 41,
+            "w": 12,
+            "h": 12
+          },
+          "loading": "lazy",
+          "fetchpriority": null
+        },
+        {
+          "kind": "img",
+          "src": "https://cdn.prod.website-files.com/677bd20abddfbf90ef7a01bb/677bd20abddfbf90ef7a01c8_Vector.svg",
+          "alt": "arrow navbar\n",
+          "natural": [
+            8,
+            5
+          ],
+          "box": {
+            "x": 742,
+            "y": 101,
+            "w": 18,
+            "h": 11
+          },
+          "loading": "lazy",
+          "fetchpriority": null
+        },
+        {
+          "kind": "img",
+          "src": "https://cdn.prod.website-files.com/677bd20abddfbf90ef7a01bb/677bd20abddfbf90ef7a01c8_Vector.svg",
+          "alt": "arrow navbar\n",
+          "natural": [
+            8,
+            5
+          ],
+          "box": {
+            "x": 742,
+            "y": 153,
+            "w": 18,
+            "h": 11
+          },
+          "loading": "lazy",
+          "fetchpriority": null
+        },
+        {
+          "kind": "img",
+          "src": "https://cdn.prod.website-files.com/677bd20abddfbf90ef7a01bb/677bd20abddfbf90ef7a01c8_Vector.svg",
+          "alt": "arrow navbar\n",
+          "natural": [
+            8,
+            5
+          ],
+          "box": {
+            "x": 742,
+            "y": 257,
+            "w": 18,
+            "h": 11
+          },
+          "loading": "lazy",
+          "fetchpriority": null
+        },
+        {
+          "kind": "img",
+          "src": "https://cdn.prod.website-files.com/677bd20abddfbf90ef7a01bb/677bd20abddfbf90ef7a01c8_Vector.svg",
+          "alt": "arrow navbar\n",
+          "natural": [
+            8,
+            5
+          ],
+          "box": {
+            "x": 742,
+            "y": 309,
+            "w": 18,
+            "h": 11
+          },
+          "loading": "lazy",
+          "fetchpriority": null
+        },
+        {
+          "kind": "img",
+          "src": "https://cdn.prod.website-files.com/677bd20abddfbf90ef7a01bb/6a4243293fc1e248a548a3d8_Gradient.svg",
+          "alt": "",
+          "natural": [
+            1905,
+            1905
+          ],
+          "box": {
+            "x": 179,
+            "y": 769,
+            "w": 390,
+            "h": 390
+          },
+          "loading": "eager",
+          "fetchpriority": null
+        },
+        {
+          "kind": "div",
+          "src": "https://cdn.prod.website-files.com/646343de6afc95b84af2d2ae/646bb6327534c5fd54dfd2cd_lottieflow-menu-nav-09-18164C-easey.json",
+          "box": {
+            "x": 332,
+            "y": 24,
+            "w": 34,
+            "h": 34
+          }
+        }
+      ],
+      "page_height": 12937,
+      "horizontal_overflow": false
+    }
+  ],
+  "og_image": {
+    "url": "https://cdn.prod.website-files.com/677bd20abddfbf90ef7a01bb/67cee95e697a38ff7063e798_649564583c43f45d2d72a18f_Weglot-thumbnail.png",
+    "status": 200,
+    "content_type": "image/png",
+    "bytes": 23190,
+    "file": "og-image.png"
+  },
+  "first_screen_downloads": [
+    {
+      "viewport": "desktop",
+      "kind": "img",
+      "alt": "",
+      "url": "https://axeptio.imgix.net/2021/07/c69f63c3-2d2d-49ec-ab23-1c592ad22189.png?auto=format&fit=crop&w=96&h=37&dpr=1",
+      "status": 200,
+      "content_type": "image/png",
+      "bytes": 2564,
+      "file": "first-screen-01.png"
+    },
+    {
+      "viewport": "desktop",
+      "kind": "img",
+      "alt": "weglot logo",
+      "url": "https://cdn.prod.website-files.com/677bd20abddfbf90ef7a01bb/678640efd4d181f55a374fd9_weglot%20logo.svg",
+      "status": 200,
+      "content_type": "image/svg+xml",
+      "bytes": 2052,
+      "file": "first-screen-02.svg"
+    },
+    {
+      "viewport": "desktop",
+      "kind": "img",
+      "alt": "Arrow down",
+      "url": "https://cdn.prod.website-files.com/677bd20abddfbf90ef7a01bb/6786438aa08bc05b3b8c28bc_Vector.svg",
+      "status": 200,
+      "content_type": "image/svg+xml",
+      "bytes": 219,
+      "file": "first-screen-03.svg"
+    },
+    {
+      "viewport": "desktop",
+      "kind": "img",
+      "alt": "arrow navbar\n",
+      "url": "https://cdn.prod.website-files.com/677bd20abddfbf90ef7a01bb/677bd20abddfbf90ef7a01c8_Vector.svg",
+      "status": 200,
+      "content_type": "image/svg+xml",
+      "bytes": 188,
+      "file": "first-screen-04.svg"
+    },
+    {
+      "viewport": "desktop",
+      "kind": "img",
+      "alt": "",
+      "url": "https://cdn.prod.website-files.com/677bd20abddfbf90ef7a01bb/6a4243293fc1e248a548a3d8_Gradient.svg",
+      "status": 200,
+      "content_type": "image/svg+xml",
+      "bytes": 1243,
+      "file": "first-screen-05.svg"
+    },
+    {
+      "viewport": "desktop",
+      "kind": "div",
+      "alt": null,
+      "url": "https://cdn.prod.website-files.com/677bd20abddfbf90ef7a01bb/679a0b52dcad69347e93562b_6733188b6bfb971ed6942b4f_Weglot_Anim.lottie",
+      "status": 200,
+      "content_type": "application/octet-stream",
+      "bytes": 189996,
+      "file": "first-screen-06.jpg"
+    },
+    {
+      "viewport": "mobile",
+      "kind": "img",
+      "alt": "",
+      "url": "https://axeptio.imgix.net/2021/07/c69f63c3-2d2d-49ec-ab23-1c592ad22189.png?auto=format&fit=crop&w=96&h=37&dpr=2",
+      "status": 200,
+      "content_type": "image/png",
+      "bytes": 5732,
+      "file": "first-screen-07.png"
+    },
+    {
+      "viewport": "mobile",
+      "kind": "div",
+      "alt": null,
+      "url": "https://cdn.prod.website-files.com/646343de6afc95b84af2d2ae/646bb6327534c5fd54dfd2cd_lottieflow-menu-nav-09-18164C-easey.json",
+      "status": 200,
+      "content_type": "application/json",
+      "bytes": 6590,
+      "file": "first-screen-08.jpg"
+    }
+  ]
+}

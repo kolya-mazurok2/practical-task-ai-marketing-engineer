@@ -1,0 +1,298 @@
+{
+  "competitor": "Transcy",
+  "url": "https://transcy.io/",
+  "captured": "2026-12-09",
+  "viewport": "desktop 1440 × 900",
+  "text_source": "page text after scripts run, in page order; block labels are ours, the text is word for word",
+  "meta": {
+    "title": "Transcy: Shopify Translation App",
+    "lang": "en-US",
+    "description": "Translate your Shopify store into any language and currency with the best Shopify translation app – featuring AI translation, multilingual SEO, and currency conversion.",
+    "canonical": [
+      "https://transcy.io/"
+    ],
+    "open_graph": {
+      "og:locale": "en_US",
+      "og:type": "website",
+      "og:title": "Transcy: Shopify Translation App",
+      "og:description": "Translate your Shopify store into any language and currency with the best Shopify translation app – featuring AI translation, multilingual SEO, and currency conversion.",
+      "og:url": "https://transcy.io/",
+      "og:site_name": "Transcy",
+      "og:updated_time": "2026-12-03T04:06:18+00:00",
+      "og:image": "https://transcy.io/wp-content/uploads/2026/03/shopify-translation-app-transcy.jpg",
+      "og:image:secure_url": "https://transcy.io/wp-content/uploads/2026/03/shopify-translation-app-transcy.jpg",
+      "og:image:width": "1600",
+      "og:image:height": "900",
+      "og:image:alt": "shopify-translation-app-transcy",
+      "og:image:type": "image/jpeg"
+    },
+    "twitter": {
+      "twitter:card": "summary_large_image",
+      "twitter:title": "Transcy: Shopify Translation App",
+      "twitter:description": "Translate your Shopify store into any language and currency with the best Shopify translation app – featuring AI translation, multilingual SEO, and currency conversion.",
+      "twitter:image": "https://transcy.io/wp-content/uploads/2026/03/shopify-translation-app-transcy.jpg",
+      "twitter:label1": "Written by",
+      "twitter:data1": "Transcy",
+      "twitter:label2": "Time to read",
+      "twitter:data2": "Less than a minute"
+    }
+  },
+  "blocks": [
+    {
+      "block": "header",
+      "lines": [
+        "Solutions",
+        "Features",
+        "Pricing",
+        "Resources",
+        "Contact",
+        "Get Started Now"
+      ]
+    },
+    {
+      "block": "hero",
+      "lines": [
+        "Hola",
+        "Hello",
+        "€",
+        "¥",
+        "₩",
+        "₹",
+        "こんにちは",
+        "$",
+        "£",
+        "Bonjour",
+        "Ciao",
+        "やっほ",
+        "The only localization solution featured by",
+        "Go global",
+        "with the best Shopify translation app",
+        "All-in-one solution for store translation, currency conversion, and multilingual SEO. Turn your global visitors into local customers.",
+        "Built for Shopify",
+        "Regional Leader",
+        "Try 7 days for free"
+      ]
+    },
+    {
+      "block": "feature_tabs",
+      "lines": [
+        "All you need to localize and expand globally",
+        "Storewide translation",
+        "Currency conversion",
+        "SEO optimization",
+        "Smart switcher",
+        "Translate your entire store and automate workflows. Our system uses multiple AI engines to ensure consistent, high-quality translation."
+      ]
+    },
+    {
+      "block": "recognition",
+      "lines": [
+        "Recognized by global leading experts",
+        "View all achievements"
+      ]
+    },
+    {
+      "block": "segments",
+      "lines": [
+        "EXPLORE SOLUTIONS",
+        "No matter your size, we’ve got you",
+        "Built for every stage of your global journey, Transcy seamlessly adapts to businesses of all scales and categories.",
+        "Simple start for newcomers",
+        "Get the essential free tools and quick-start setup to test global markets without heavy investment.",
+        "Solution for Newcomers",
+        "Scalable tools for growing businesses",
+        "Unlock powerful automation and advanced SEO to maximize revenue across multiple markets.",
+        "Solution for Scaling Businesses",
+        "All-inclusive solution for established enterprises",
+        "Guaranteed stability, customized API access, and dedicated support for high-volume operations.",
+        "Solution for Enterprises"
+      ]
+    },
+    {
+      "block": "quote_and_counter",
+      "lines": [
+        "This translation app is truly outstanding — feature-rich, fully functional, and capable of real-time automatic translation across multiple languages and countries.",
+        "Glare Fusion | Home Decor | Hong Kong SAR",
+        "250K+",
+        "merchants",
+        "have successfully expanded internationally with Transcy"
+      ]
+    },
+    {
+      "block": "translation_features",
+      "lines": [
+        "TRANSLATION FEATURES",
+        "Translation that actually works",
+        "Translation Feature",
+        "147+ languages",
+        "from major to niche",
+        "Transcy is the only app that empowers you to translate and fine-tune content in 147+ languages — giving you unmatched global reach.",
+        "English",
+        "Español",
+        "Français",
+        "Deutsch",
+        "Best-in-class",
+        "translation quality",
+        "Transcy does not rely on a single system — we utilize multiple top-tier AI models and engines to ensure the highest quality of results.",
+        "SEO optimized",
+        "to rank higher in every market",
+        "Optimize your store for international SEO with translated URLs, meta tags, and hreflang — all indexed through server-side translation.",
+        "Most comprehensive",
+        "translation coverage",
+        "From product pages to checkout, blogs, apps, and even images — ensure every part of your store speaks your customers’ language.",
+        "Save 3X time",
+        "with automations",
+        "Automate and manage translations effortlessly, letting you spend less time on manual work and more time growing your business."
+      ]
+    },
+    {
+      "block": "currency_converter",
+      "lines": [
+        "CURRENCY CONVERTER",
+        "Powerful currency conversion made simple",
+        "Currency Converter",
+        "Smart rules for local pricing",
+        "Auto-convert 168 currencies, set smart rounding rules, and notify customers in cart for total price transparency.",
+        "Seamlessly integrated with Shopify payment",
+        "Transcy works hand-in-hand with Shopify Payments so buyers always pay exactly what they expect, in their currency."
+      ]
+    },
+    {
+      "block": "switcher",
+      "lines": [
+        "LANGUAGE & CURRENCY SWITCHER",
+        "A smart switcher that matches your brand",
+        "Explore Switcher",
+        "Instant geolocation",
+        "Automatically detect your visitor's location to show their local language and currency the moment they land on your site.",
+        "Looks perfect on every device",
+        "With over 70% of traffic on mobile, our switcher is designed to be touch-friendly, unobtrusive, and fully responsive on small screens."
+      ]
+    },
+    {
+      "block": "integrations",
+      "lines": [
+        "INTEGRATIONS",
+        "All your 3rd-party app content, translated",
+        "See all intergrations"
+      ]
+    },
+    {
+      "block": "customer_stories",
+      "lines": [
+        "Customer Stories",
+        "From first sale to global scale — see how brands like yours thrive globally with Transcy.",
+        "\"Transcy has definitely helped us in translating our website, which was originally in English. We used it for our French translation, and it’s definitely benefited us in the sense that we can diversify our markets.\"",
+        "Read full story"
+      ]
+    },
+    {
+      "block": "partners",
+      "lines": [
+        "Powered by industry leaders",
+        "We collaborate with top-tier technology partners to deliver world-class translation quality and stability."
+      ]
+    },
+    {
+      "block": "reviews",
+      "lines": [
+        "Loved by merchants worldwide",
+        "This one is the best in terms of translation, but also in terms of usage! The connection with OpenAi makes the translation super accurate and it keeps the tone of voice of the website (which is very important). The app itself is easy to navigate. Also, the customer service is top notch. They make sure to help you out and to see if everything is set up right.",
+        "Curly Secret",
+        "Netherlands • 5 days using the app",
+        "Im using this app for more than a year and Im very impressed by its accurate translations and user-friendly interface. What stood out the most was the exceptional customer service. I highly recommend this app to anyone in need of reliable language translations and top-notch customer service.",
+        "KLAYIT",
+        "Switzerland • Almost 2 years using the app",
+        "We've been using Transcy for our multilingual Shopify store and are really happy with its features and performance. It’s user-friendly, works smoothly, and makes localization easy and efficient. Highly recommended for anyone looking to expand their store into multiple languages!",
+        "Pet's Heaven",
+        "Poland • 2 months using the app",
+        "The Transcy app has delivered outstanding translations to our website. The automated translations combined with a specific glossary create a solid translation for trade specific terms. For several issues their support team is always quick to resolve.",
+        "Tobacco Lifestyle, Lucky Time Enterprises Limited",
+        "Hong Kong SAR • Over 1 year using the app",
+        "Serenaa is Awesome. Transcy is not the easiest app to navigate when you have a large Shopify site in English and in German. But Serenaa was very patient and dedicated to fixing our issue. Thank you Transcy and Serenaa for all your help and for getting our site fixed before we went live on Facebook in Germany!!!!!",
+        "Arwendayle",
+        "United States • Almost 3 years using the app",
+        "Translating the store is a real chore and Shopify does not support all required translations. That is why we decided to give Transcy a try. So far, it has worked really well although it is not always intuitive to operate. The support is really good though so that problem is mitigated by the professional assistance one can get.",
+        "Crinklz",
+        "Germany • About 1 year using the app",
+        "Highly recommended! Transcy is a game-changer for language translation, and their customer support is simply amazing. The app's translations are accurate and cover a wide range of languages, making it a go-to for my communication needs. Transcy and its exceptional support have won me over completely!",
+        "CHADO",
+        "Switzerland • Almost 2 years using the app",
+        "Transcy is by far one of the best translation apps I've used on Shopify. The translations are accurate and professional, and the interface is very intuitive. Highly recommended if you're looking to sell internationally and want to offer a seamless multilingual experience to your customers. 10/10!",
+        "Twopoint",
+        "Germany • 4 months using the app"
+      ]
+    },
+    {
+      "block": "stats",
+      "lines": [
+        "250K+",
+        "Active Merchants",
+        "4.6/5",
+        "Shopify App Rating",
+        "2.5x",
+        "Revenue Increase"
+      ]
+    },
+    {
+      "block": "blog",
+      "lines": [
+        "What’s new at Transcy",
+        "Stay ahead of the curve with our latest guides, new features designed, and tips for scaling your Shopify store worldwide.",
+        "Product Updates",
+        "Transcy’s New Pricing Plans: What You Need To Know",
+        "Over the past five years, Transcy has grown alongside you. From a simple translation app, it has become a complete...",
+        "Product Updates",
+        "Feature Upgrade: Introducing AI Translate Image (Beta)",
+        "We’re excited to roll out a powerful upgrade to help you translate your store’s images faster and more accurately: AI...",
+        "Translation Apps",
+        "10 Best Shopify Translation Apps: Pricing, Rating, Features, Pros & Cons",
+        "With tons of translation apps available on the Shopify App Store, we bet brands like you don’t lack choice. Hence,..."
+      ]
+    },
+    {
+      "block": "experts",
+      "lines": [
+        "Backed by experts who build top Shopify eCommerce solutions"
+      ]
+    },
+    {
+      "block": "final_cta",
+      "lines": [
+        "Ready to go global?",
+        "Join 250,000+ merchants expanding worldwide. Free plan available.",
+        "Get started for free",
+        "Explore pricing plans"
+      ]
+    },
+    {
+      "block": "footer",
+      "lines": [
+        "About",
+        "About Us",
+        "Achievements",
+        "Privacy Policy",
+        "Terms & Conditions",
+        "Contact Us",
+        "Features",
+        "Translation",
+        "Integrations",
+        "Switcher",
+        "Multilingual SEO",
+        "Currency Converter",
+        "Resources",
+        "Product Updates",
+        "Customer Stories",
+        "Help Center",
+        "Get Transcy Demo",
+        "App Status",
+        "Solutions for",
+        "Newcomers",
+        "Scaling Business",
+        "Establish Enterprises",
+        "Partners & Agencies",
+        "© Transcy by FireGroup JSC, All Rights Reserved"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,197 @@
+{
+  "title": "Weglot | Your solution for website translation and multilingual SEO",
+  "lang": "en",
+  "tags": [
+    {
+      "tag": "meta",
+      "http-equiv": "origin-trial",
+      "content": "A7vZI3v+Gz7JfuRolKNM4Aff6zaGuT7X0mf3wtoZTnKv6497cVMnhy03KDqX7kBz/q/iidW7srW31oQbBt4VhgoAAACUeyJvcmlnaW4iOiJodHRwczovL3d3dy5nb29nbGUuY29tOjQ0MyIsImZlYXR1cmUiOiJEaXNhYmxlVGhpcmRQYXJ0eVN0b3JhZ2VQYXJ0aXRpb25pbmczIiwiZXhwaXJ5IjoxNzU3OTgwODAwLCJpc1N1YmRvbWFpbiI6dHJ1ZSwiaXNUaGlyZFBhcnR5Ijp0cnVlfQ=="
+    },
+    {
+      "tag": "meta",
+      "charset": "utf-8"
+    },
+    {
+      "tag": "meta",
+      "content": "Translate your site in minutes, reach a wider audience with Weglot. Display and manage multilingual content effortlessly, no code needed.",
+      "name": "description"
+    },
+    {
+      "tag": "meta",
+      "content": "Weglot | Your solution for website translation and multilingual SEO",
+      "property": "og:title"
+    },
+    {
+      "tag": "meta",
+      "content": "Translate your site in minutes, reach a wider audience with Weglot. Display and manage multilingual content effortlessly, no code needed.",
+      "property": "og:description"
+    },
+    {
+      "tag": "meta",
+      "content": "https://cdn.prod.website-files.com/677bd20abddfbf90ef7a01bb/67cee95e697a38ff7063e798_649564583c43f45d2d72a18f_Weglot-thumbnail.png",
+      "property": "og:image"
+    },
+    {
+      "tag": "meta",
+      "content": "Weglot | Your solution for website translation and multilingual SEO",
+      "name": "twitter:title"
+    },
+    {
+      "tag": "meta",
+      "content": "Translate your site in minutes, reach a wider audience with Weglot. Display and manage multilingual content effortlessly, no code needed.",
+      "name": "twitter:description"
+    },
+    {
+      "tag": "meta",
+      "content": "https://cdn.prod.website-files.com/677bd20abddfbf90ef7a01bb/67cee95e697a38ff7063e798_649564583c43f45d2d72a18f_Weglot-thumbnail.png",
+      "name": "twitter:image"
+    },
+    {
+      "tag": "meta",
+      "property": "og:type",
+      "content": "website"
+    },
+    {
+      "tag": "meta",
+      "content": "summary_large_image",
+      "name": "twitter:card"
+    },
+    {
+      "tag": "meta",
+      "content": "width=device-width, initial-scale=1",
+      "name": "viewport"
+    },
+    {
+      "tag": "meta",
+      "content": "83dzBr0iAgPgQkD-unDKJ-aBnC1P-ejdgP9NzdngsYs",
+      "name": "google-site-verification"
+    },
+    {
+      "tag": "meta",
+      "content": "Webflow",
+      "name": "generator"
+    },
+    {
+      "tag": "meta",
+      "name": "msvalidate.01",
+      "content": "49C2B7A9F49955197E9B0ACA33222CA2"
+    },
+    {
+      "tag": "link",
+      "href": "https://www.weglot.com",
+      "rel": "canonical"
+    },
+    {
+      "tag": "meta",
+      "property": "og:url",
+      "content": "https://www.weglot.com"
+    },
+    {
+      "tag": "link",
+      "href": "https://www.weglot.com",
+      "hreflang": "en",
+      "rel": "alternate"
+    },
+    {
+      "tag": "link",
+      "href": "https://www.weglot.com/fr",
+      "hreflang": "fr",
+      "rel": "alternate"
+    },
+    {
+      "tag": "link",
+      "href": "https://www.weglot.com/de",
+      "hreflang": "de",
+      "rel": "alternate"
+    },
+    {
+      "tag": "link",
+      "href": "https://www.weglot.com/it",
+      "hreflang": "it",
+      "rel": "alternate"
+    },
+    {
+      "tag": "link",
+      "href": "https://www.weglot.com/ja",
+      "hreflang": "ja",
+      "rel": "alternate"
+    },
+    {
+      "tag": "link",
+      "href": "https://www.weglot.com/es",
+      "hreflang": "es",
+      "rel": "alternate"
+    },
+    {
+      "tag": "link",
+      "href": "https://www.weglot.com/nl",
+      "hreflang": "nl",
+      "rel": "alternate"
+    },
+    {
+      "tag": "link",
+      "href": "https://www.weglot.com/tr",
+      "hreflang": "tr",
+      "rel": "alternate"
+    },
+    {
+      "tag": "link",
+      "href": "https://www.weglot.com/ar",
+      "hreflang": "ar",
+      "rel": "alternate"
+    },
+    {
+      "tag": "link",
+      "href": "https://www.weglot.com/ko",
+      "hreflang": "ko",
+      "rel": "alternate"
+    },
+    {
+      "tag": "link",
+      "href": "https://www.weglot.com/sv",
+      "hreflang": "sv",
+      "rel": "alternate"
+    },
+    {
+      "tag": "link",
+      "href": "https://www.weglot.com/hi",
+      "hreflang": "hi",
+      "rel": "alternate"
+    },
+    {
+      "tag": "link",
+      "href": "https://www.weglot.com/no",
+      "hreflang": "no",
+      "rel": "alternate"
+    },
+    {
+      "tag": "link",
+      "href": "https://www.weglot.com/pl",
+      "hreflang": "pl",
+      "rel": "alternate"
+    },
+    {
+      "tag": "link",
+      "href": "https://www.weglot.com/cs",
+      "hreflang": "cs",
+      "rel": "alternate"
+    },
+    {
+      "tag": "link",
+      "href": "https://www.weglot.com/zh",
+      "hreflang": "zh",
+      "rel": "alternate"
+    },
+    {
+      "tag": "link",
+      "href": "https://www.weglot.com/br",
+      "hreflang": "br",
+      "rel": "alternate"
+    },
+    {
+      "tag": "meta",
+      "name": "google",
+      "content": "notranslate"
+    }
+  ]
+}

@@ -1,0 +1,632 @@
+{
+  "page": "Versalo landing page",
+  "status": "draft",
+  "date": "2026-12-09",
+  "main_reference": "Sell in 30 languages by Friday",
+  "supports_values": {
+    "fast": "serves \"by Friday\"",
+    "many_languages": "serves \"30 languages\"",
+    "brief": "required by the brief, as written there",
+    "conversion": "serves the signup"
+  },
+  "fields": {
+    "supports": "which part of the main reference the line serves",
+    "new_fact": "a product fact the line states that the brief does not give; Versalo is fictional, so these are allowed",
+    "fictional_proof": "an invented number, store or review; the footer says the product is fictional",
+    "pattern_from": "the competitor pattern the line follows"
+  },
+  "block_order": [
+    "header",
+    "hero",
+    "proof",
+    "benefits",
+    "week",
+    "languages",
+    "reviews",
+    "faq",
+    "pricing_and_signup",
+    "footer"
+  ],
+  "meta": {
+    "title": {
+      "text": "Versalo: translate your Shopify store into 30 languages",
+      "supports": [
+        "many_languages",
+        "brief"
+      ]
+    },
+    "description": {
+      "text": "Versalo translates your Shopify store into 30 languages in one click. Sell in 30 languages by Friday. Starter plan $19/month.",
+      "supports": [
+        "fast",
+        "many_languages",
+        "brief"
+      ]
+    },
+    "og:title": {
+      "text": "Sell in 30 languages by Friday | Versalo",
+      "supports": [
+        "fast",
+        "many_languages",
+        "brief"
+      ]
+    },
+    "og:description": {
+      "text": "Translate your Shopify store into 30 languages in one click and sell abroad by Friday. Starter plan $19/month.",
+      "supports": [
+        "fast",
+        "many_languages",
+        "brief"
+      ]
+    },
+    "og:image:alt": {
+      "text": "Not yet known: set when the hero visual is made",
+      "supports": [
+        "brief"
+      ]
+    }
+  },
+  "blocks": [
+    {
+      "block": "header",
+      "logo": {
+        "text": "Versalo"
+      },
+      "cta": {
+        "text": "Get started",
+        "supports": [
+          "conversion"
+        ],
+        "pattern_from": "all 3: a CTA in the header"
+      }
+    },
+    {
+      "block": "hero",
+      "badge": {
+        "text": "The only localization solution featured by",
+        "logo": "Shopify",
+        "supports": [
+          "conversion"
+        ],
+        "fictional_proof": true,
+        "note": "the Shopify logo follows the text, as on Transcy",
+        "pattern_from": "Transcy hero badge \"The only localization solution featured by\" with the Shopify logo"
+      },
+      "headline": {
+        "text": "Sell in 30 languages by Friday",
+        "supports": [
+          "brief",
+          "fast",
+          "many_languages"
+        ]
+      },
+      "subheadline": {
+        "text": "Versalo translates your whole Shopify store into 30 languages in minutes. One click, and buyers abroad see your products, pages and checkout in their own language and currency.",
+        "supports": [
+          "fast",
+          "many_languages"
+        ],
+        "new_fact": "translation takes minutes; products, pages and checkout are translated; prices show in the buyer's currency",
+        "pattern_from": "LangShop \"Translate Your Store In Minutes. Sell Anywhere.\"; Transcy \"Turn your global visitors into local customers.\""
+      },
+      "trust_badges": {
+        "text": [
+          "Built for Shopify"
+        ],
+        "supports": [
+          "conversion"
+        ],
+        "fictional_proof": true,
+        "pattern_from": "Transcy and LangShop: \"Built for Shopify\" in the hero"
+      },
+      "cta": {
+        "text": "Translate my store",
+        "supports": [
+          "conversion"
+        ]
+      },
+      "under_cta": {
+        "text": "Starter plan $19/month · Cancel anytime",
+        "supports": [
+          "brief",
+          "conversion"
+        ],
+        "new_fact": "cancel anytime",
+        "pattern_from": "all 3: a risk reducer under the CTA"
+      },
+      "rating": {
+        "text": "★★★★★ 4.9/5 from 1,240 store owners",
+        "supports": [
+          "conversion"
+        ],
+        "fictional_proof": true,
+        "pattern_from": "Weglot: 3 ratings next to the CTA; LangShop \"⭐4.8 | Trusted by 8k+ Brands\""
+      },
+      "visual_alt": {
+        "text": "The same product page in English, Spanish, French, German and Japanese, with the price in dollars, euros and yen",
+        "supports": [
+          "many_languages"
+        ],
+        "pattern_from": "LangShop hero GIF: one product card in 4 languages and 3 currencies"
+      },
+      "visual_frames": {
+        "text": [
+          "English · USD",
+          "Español · EUR",
+          "Français · EUR",
+          "Deutsch · EUR",
+          "日本語 · JPY"
+        ],
+        "supports": [
+          "many_languages"
+        ],
+        "new_fact": "the currency changes with the language",
+        "note": "the switcher labels inside the 5 frame images; the full frame text is in hero-frames.json"
+      }
+    },
+    {
+      "block": "proof",
+      "items": [
+        {
+          "number": "30",
+          "label": "languages in one plan",
+          "supports": [
+            "many_languages",
+            "brief"
+          ]
+        },
+        {
+          "number": "1 click",
+          "label": "translates the whole store",
+          "supports": [
+            "fast",
+            "brief"
+          ]
+        },
+        {
+          "number": "4 minutes",
+          "label": "average setup time",
+          "supports": [
+            "fast"
+          ],
+          "fictional_proof": true,
+          "pattern_from": "Weglot \"4 minutes\""
+        },
+        {
+          "number": "12,400+",
+          "label": "Shopify stores sell abroad with Versalo",
+          "supports": [
+            "many_languages"
+          ],
+          "fictional_proof": true,
+          "pattern_from": "Transcy \"250K+ merchants\"; Weglot \"111,368+ global brands\""
+        }
+      ],
+      "store_names_label": {
+        "text": "Stores selling abroad with Versalo",
+        "supports": [
+          "many_languages"
+        ],
+        "fictional_proof": true
+      },
+      "store_names": {
+        "text": [
+          "Lumen & Wick",
+          "Tidewell Surf",
+          "Verdeluz Ceramics",
+          "Nordhaus Wool",
+          "Maison Brumelle"
+        ],
+        "supports": [
+          "conversion"
+        ],
+        "fictional_proof": true,
+        "note": "shown as text wordmarks, no images",
+        "pattern_from": "all 3: a strip of client logos under the hero"
+      }
+    },
+    {
+      "block": "benefits",
+      "heading": {
+        "text": "From one click to 30 languages",
+        "supports": [
+          "fast",
+          "many_languages"
+        ]
+      },
+      "items": [
+        {
+          "title": {
+            "text": "The whole store in one click",
+            "supports": [
+              "fast"
+            ]
+          },
+          "body": {
+            "text": "Products, collections, pages, checkout and emails are translated in one run, in minutes. New products are translated as soon as you add them.",
+            "supports": [
+              "fast"
+            ],
+            "new_fact": "emails are translated; new products are translated on add"
+          }
+        },
+        {
+          "title": {
+            "text": "30 languages your buyers read",
+            "supports": [
+              "many_languages"
+            ]
+          },
+          "body": {
+            "text": "Español, Français, Deutsch, 日本語, Português and 25 more. Buyers pick their language and currency in a switcher on every page.",
+            "supports": [
+              "many_languages"
+            ],
+            "new_fact": "a language and currency switcher on every page"
+          }
+        },
+        {
+          "title": {
+            "text": "Found on Google in 30 languages",
+            "supports": [
+              "many_languages"
+            ]
+          },
+          "body": {
+            "text": "Each language gets its own pages, titles and descriptions, so buyers abroad find your products when they search in their language.",
+            "supports": [
+              "many_languages"
+            ],
+            "new_fact": "each language has its own pages, titles and descriptions"
+          }
+        }
+      ]
+    },
+    {
+      "block": "week",
+      "heading": {
+        "text": "Your week with Versalo",
+        "supports": [
+          "fast"
+        ]
+      },
+      "steps": [
+        {
+          "day": "Monday",
+          "text": "Install Versalo in your Shopify admin.",
+          "supports": [
+            "fast"
+          ]
+        },
+        {
+          "day": "Tuesday",
+          "text": "Pick your languages and press Translate. The whole store is translated in minutes.",
+          "supports": [
+            "fast",
+            "many_languages"
+          ]
+        },
+        {
+          "day": "Wednesday",
+          "text": "Review any line in the editor. Your edits stay when the store updates.",
+          "supports": [
+            "fast"
+          ],
+          "new_fact": "an editor; edits are kept on update"
+        },
+        {
+          "day": "Thursday",
+          "text": "Turn on the language and currency switcher.",
+          "supports": [
+            "many_languages"
+          ]
+        },
+        {
+          "day": "Friday",
+          "text": "Your store sells in 30 languages.",
+          "supports": [
+            "fast",
+            "many_languages"
+          ]
+        }
+      ],
+      "pattern_from": "Weglot hero steps: \"Connect\", \"Detecting and AI translating\", \"(Optional) Review & edit\""
+    },
+    {
+      "block": "languages",
+      "heading": {
+        "text": "30 languages, all in the Starter plan",
+        "supports": [
+          "many_languages",
+          "brief"
+        ]
+      },
+      "items": {
+        "text": [
+          "Español",
+          "Français",
+          "Deutsch",
+          "Italiano",
+          "Português",
+          "Nederlands",
+          "Polski",
+          "Svenska",
+          "Dansk",
+          "Norsk",
+          "Suomi",
+          "Čeština",
+          "Magyar",
+          "Română",
+          "Български",
+          "Ελληνικά",
+          "Türkçe",
+          "Українська",
+          "العربية",
+          "עברית",
+          "हिन्दी",
+          "日本語",
+          "한국어",
+          "简体中文",
+          "繁體中文",
+          "ไทย",
+          "Tiếng Việt",
+          "Bahasa Indonesia",
+          "Bahasa Melayu",
+          "Filipino"
+        ],
+        "supports": [
+          "many_languages"
+        ],
+        "new_fact": "the list of the 30 languages",
+        "pattern_from": "Weglot: language names in their own scripts"
+      }
+    },
+    {
+      "block": "reviews",
+      "heading": {
+        "text": "Stores that went live by Friday",
+        "supports": [
+          "fast"
+        ]
+      },
+      "items": [
+        {
+          "stars": 5,
+          "quote": {
+            "text": "We installed Versalo on Monday and had our first order from Lyon on Friday.",
+            "supports": [
+              "fast"
+            ]
+          },
+          "author": {
+            "text": "Marta, Lumen & Wick, Portugal · 4 months on Versalo"
+          },
+          "fictional_proof": true
+        },
+        {
+          "stars": 5,
+          "quote": {
+            "text": "Our buyers in Japan now read every product page and the checkout in Japanese. Orders from Japan doubled in two months.",
+            "supports": [
+              "many_languages"
+            ]
+          },
+          "author": {
+            "text": "Daniel, Tidewell Surf, Australia · 7 months on Versalo"
+          },
+          "fictional_proof": true
+        },
+        {
+          "stars": 5,
+          "quote": {
+            "text": "Setup took 4 minutes. Every new product is in 30 languages the moment we add it.",
+            "supports": [
+              "fast",
+              "many_languages"
+            ]
+          },
+          "author": {
+            "text": "Sofia, Verdeluz Ceramics, Mexico · 1 year on Versalo"
+          },
+          "fictional_proof": true
+        }
+      ],
+      "pattern_from": "all 3: five-star reviews with store name and country; Transcy adds time using the app"
+    },
+    {
+      "block": "faq",
+      "heading": {
+        "text": "Questions",
+        "supports": [
+          "conversion"
+        ]
+      },
+      "items": [
+        {
+          "q": {
+            "text": "How long does it take to translate my Shopify store?"
+          },
+          "a": {
+            "text": "One click starts it, and most stores are translated in minutes. You can sell in 30 languages the same week.",
+            "supports": [
+              "fast"
+            ]
+          }
+        },
+        {
+          "q": {
+            "text": "Which languages does Versalo support?"
+          },
+          "a": {
+            "text": "30 languages, including Spanish, French, German, Japanese, Chinese, Arabic and Hindi.",
+            "supports": [
+              "many_languages"
+            ]
+          }
+        },
+        {
+          "q": {
+            "text": "Can I edit a translation?"
+          },
+          "a": {
+            "text": "Yes. Open any line in the editor and change it. Your edit stays when the store updates.",
+            "supports": [
+              "conversion"
+            ]
+          }
+        },
+        {
+          "q": {
+            "text": "Do prices show in my buyer's currency?"
+          },
+          "a": {
+            "text": "Yes. The price changes with the language, in the currency of the buyer.",
+            "supports": [
+              "many_languages"
+            ]
+          }
+        },
+        {
+          "q": {
+            "text": "Can I cancel?"
+          },
+          "a": {
+            "text": "Yes. Starter is $19/month and you can cancel anytime.",
+            "supports": [
+              "brief",
+              "conversion"
+            ]
+          }
+        }
+      ],
+      "note": "built with details and summary elements, no script",
+      "pattern_from": "LangShop: an FAQ written as search questions"
+    },
+    {
+      "block": "pricing_and_signup",
+      "heading": {
+        "text": "Your store in 30 languages by Friday",
+        "supports": [
+          "fast",
+          "many_languages"
+        ],
+        "pattern_from": "all 3: a final CTA block at the end of the page"
+      },
+      "sub": {
+        "text": "One plan. Every language. Cancel anytime.",
+        "supports": [
+          "many_languages",
+          "conversion"
+        ]
+      },
+      "plan": {
+        "text": "Starter",
+        "supports": [
+          "brief"
+        ]
+      },
+      "price": {
+        "text": "$19/month",
+        "supports": [
+          "brief"
+        ]
+      },
+      "plan_items": [
+        {
+          "text": "All 30 languages",
+          "supports": [
+            "many_languages"
+          ]
+        },
+        {
+          "text": "The whole store translated in one click",
+          "supports": [
+            "fast"
+          ]
+        },
+        {
+          "text": "Prices in your buyer's currency",
+          "supports": [
+            "many_languages"
+          ]
+        },
+        {
+          "text": "Pages for Google in every language",
+          "supports": [
+            "many_languages"
+          ]
+        },
+        {
+          "text": "Cancel anytime",
+          "supports": [
+            "conversion"
+          ]
+        }
+      ],
+      "form": {
+        "heading": {
+          "text": "Start selling in 30 languages",
+          "supports": [
+            "many_languages"
+          ]
+        },
+        "name_label": {
+          "text": "Name",
+          "supports": [
+            "brief"
+          ]
+        },
+        "email_label": {
+          "text": "Email",
+          "supports": [
+            "brief"
+          ]
+        },
+        "email_placeholder": {
+          "text": "you@store.com",
+          "supports": [
+            "conversion"
+          ]
+        },
+        "submit": {
+          "text": "Start for $19/month",
+          "supports": [
+            "brief",
+            "conversion"
+          ]
+        },
+        "error_name_empty": {
+          "text": "Enter your name.",
+          "supports": [
+            "brief"
+          ]
+        },
+        "error_email_empty": {
+          "text": "Enter your email.",
+          "supports": [
+            "brief"
+          ]
+        },
+        "error_email_invalid": {
+          "text": "Enter a valid email, for example you@store.com.",
+          "supports": [
+            "brief"
+          ]
+        },
+        "success": {
+          "text": "Thank you, {name}. You are signed up for Versalo Starter.",
+          "supports": [
+            "brief"
+          ],
+          "note": "{name} is the name from the form, inserted as text"
+        }
+      }
+    },
+    {
+      "block": "footer",
+      "text": {
+        "text": "© 2026 Versalo. A fictional product."
+      }
+    }
+  ]
+}

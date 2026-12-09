@@ -1,0 +1,210 @@
+{
+  "competitor": "LangShop",
+  "url": "https://langshop.io/",
+  "captured": "2026-12-09",
+  "viewport": "desktop 1440 × 900",
+  "text_source": "page text after scripts run, in page order; block labels are ours, the text is word for word",
+  "meta": {
+    "title": "Langshop Shopify Translation App & Magento 2 Translation Extension | Import Store Translations",
+    "lang": "en",
+    "description": "Translate your store effortlessly with the best Shopify translation app and Magento 2 translation extension. Import translations from Magento to Shopify, boost SEO, and go multilingual in minutes.",
+    "canonical": [
+      "https://langshop.io/",
+      "https://langshop.io"
+    ],
+    "open_graph": {},
+    "twitter": {}
+  },
+  "notes": [
+    "The page has no Open Graph or Twitter tags.",
+    "\"Langshop Home\" is the text of the page h1. It does not show on the screenshots; the visible headline is \"Translate Your Store In Minutes. Sell Anywhere. Boost Revenue.\"",
+    "\"Demo for ShopifyDemo for Magento\" is one line in the page text: 2 buttons with no space between them."
+  ],
+  "blocks": [
+    {
+      "block": "header",
+      "lines": [
+        "GO TO MAIN CONTENT",
+        "LangShop",
+        "Translation of your store",
+        "Features",
+        "Pricing",
+        "Shopify Services",
+        "Resources",
+        "Partners",
+        "START FREE"
+      ]
+    },
+    {
+      "block": "hero",
+      "lines": [
+        "Langshop Home",
+        "Built for Shopify",
+        "Translate Your Store In Minutes. Sell Anywhere. Boost Revenue.",
+        "Smart AI translations, professional translation agency service, and built-in SEO — no word limits, predictable pricing.",
+        "START YOUR FREE TRIAL",
+        "⭐4.8 | Trusted by 8k+ Brands"
+      ]
+    },
+    {
+      "block": "value_props",
+      "lines": [
+        "Tailored to Your Business Size",
+        "Choose a plan that fits your growth—only pay for what you need.",
+        "Unlimited Words",
+        "Translate unlimited content without surprise fees.",
+        "By Certified Professionals",
+        "Adobe Technology Partner and Shopify Plus certified with 20+ years of e‑commerce expertise."
+      ]
+    },
+    {
+      "block": "features",
+      "lines": [
+        "We Help You Expand Globally With Ease",
+        "220+ languages support",
+        "Empower your store for a global audience: our integration for Shopify and Adobe Commerce instantly unlocks translations in over 220 languages—no exhausting technical setup, no developer needed. Launch your localized storefront in minutes and start selling in new markets immediately.",
+        "Make the most of AI and human translations",
+        "Balance speed and precision: generate fast, high-quality translations with our AI engines (OpenAI (Shopify only), DeepL Pro, or Google Cloud), fine-tune translation with glossary rules, then perfect the nuance with LangShop’s editor, or partner with a professional translation agency for maximum quality.",
+        "Built-in multilingual SEO",
+        "Boost international visibility with language-specific URLs (translated handles) and localized SEO fields like page titles and meta descriptions.",
+        "Shopify automatically generates hreflang tags, helping search engines show the right language version to each visitor."
+      ]
+    },
+    {
+      "block": "demos",
+      "lines": [
+        "Interactive Demos",
+        "Experience LangShop’s seamless translation in action—no login required.",
+        "Demo for ShopifyDemo for Magento"
+      ]
+    },
+    {
+      "block": "integrations",
+      "lines": [
+        "Integrates Seamlessly With Other Shopify Apps",
+        "Extensive integration capabilities allow you to work well with Adobe Commerce extensions and other Shopify apps."
+      ]
+    },
+    {
+      "block": "reviews",
+      "lines": [
+        "Merchants Love Us",
+        "Join our growing community of brands that rely on LangShop for seamless website translations that deliver outstanding results.",
+        "⭐⭐⭐⭐⭐",
+        "LangShop totally rocked my Shopify store's language game! Setting up new languages was like a walk in the park with its super easy interface. And guess what? Its AI-powered translations were spot-on, saving me loads of time.",
+        "But wait, there's more! I could customize the language switchers to match my store's vibe perfectly, making it all look slick. And when I hit a snag, the support team was there in a flash, sorting things out like pros.",
+        "In a nutshell, LangShop is THE tool if you're serious about going global with your Shopify store. It's easy, accurate, and the support is top-notch. Seriously, give it a shot!",
+        "RingConn, United States",
+        "⭐⭐⭐⭐⭐",
+        "I had an absolutely remarkable experience with LangShop AI Language Translate. I was amazed at how easy and efficient the process of translating my Shopify website was. The intuitive interface allowed me to easily manage all translations for the various pages and sections of my online store. The quality of the translations is also remarkable, with each translation being natural and properly tailored to the target audience.",
+        "Furthermore, the customer support team was extremely responsive and helpful. They promptly addressed any questions or issues I encountered and went above and beyond to ensure that I was completely satisfied with their service.",
+        "DRUZY, Romania",
+        "⭐⭐⭐⭐⭐",
+        "Have been using this app now for over 2 years. Since then a lot has been improved. Tried also many other apps, but still this is the winner for the following reasons: Full access to every facet of translations: Products, Theme, Collections, can all be manually checked. Setting up rules like do not translate brand names for example and with Dynamic text translations basically there is nothing left which does not translate.",
+        "All in all a massive improvement compared with 2 years ago when there were many glitches, but even 2 years ago there were ways in how to deal with those. So keep on going developing this app: it is getting better all the time.",
+        "Barista och Espresso, Sweden"
+      ]
+    },
+    {
+      "block": "resources",
+      "lines": [
+        "Explore More",
+        "Uncover Top Tips for Excelling with Your Multilingual Website",
+        "Strengthen your skills and uncover key information to scale your business worldwide through our last resource collection.",
+        "GUIDE",
+        "GUIDE TO CREATE A SUCCESSFUL MULTILINGUAL WEBSITE",
+        "Discover 10 proven tips for creating a successful multilingual website and unlock your potential for international growth.",
+        "CASE STUDY",
+        "HOW INCLUSIVE INC INCREASED THEIR ORGANIC TRAFFIC BY 250%",
+        "Learn how Inclusive Inc boosted their international Shopify store traffic by 250% using LangShop. Discover their story and the benefits of translating website content to reach a global audience effortlessly.",
+        "BLOG",
+        "HOW TO MOVE TRANSLATIONS FROM SHOPIFY TRANSLATE & ADAPT OR TRANSCY TO LANGSHOP QUICKLY",
+        "Sometimes your current language translation app is no longer enough – it is limited in what another translation app offers. So if this situation sounds familiar to you, this little guide might be helpful.",
+        "Explore more"
+      ]
+    },
+    {
+      "block": "support",
+      "lines": [
+        "Get superior support 24/7/365",
+        "We are ALWAYS online",
+        "Multiple channels of communication",
+        "Get Support"
+      ]
+    },
+    {
+      "block": "faq",
+      "lines": [
+        "Frequently Asked Questions",
+        "Have something to ask us?",
+        "What is the best translation app for Shopify?",
+        "How do I make my Shopify store multi language?",
+        "How to add multiple languages to Shopify store?",
+        "How do I translate checkout on Shopify?",
+        "How do I automatically translate a website to other languages?"
+      ]
+    },
+    {
+      "block": "final_cta",
+      "lines": [
+        "Start Translating For Free, 14-day Free Trial Available!",
+        "Discover LangShop right away and experience its functionality firsthand.",
+        "Use it for free for 14 days, or enroll to the free plan, or upgrade when you're ready to access premium features.",
+        "✔️",
+        "No word limits",
+        "✔️",
+        "No hidden costs",
+        "✔️",
+        "AI translations",
+        "✔️",
+        "ChatGPT-4 integration",
+        "✔️",
+        "Full editing control",
+        "✔️",
+        "Multilingual SEO",
+        "Start Free",
+        "No commitment"
+      ]
+    },
+    {
+      "block": "footer",
+      "lines": [
+        "RESOURCES",
+        "FAQ",
+        "UpTime page",
+        "Help center",
+        "INTERESTING",
+        "Supported languages",
+        "Supported currencies",
+        "Blog",
+        "Community",
+        "LangShop customers",
+        "Demo store",
+        "COMPANY",
+        "Contact us",
+        "SOCIAL NETWORKS",
+        "Twitter",
+        "Linkedin",
+        "Facebook",
+        "Instagram",
+        "YouTube",
+        "© Aheadworks 2026",
+        "Terms of Service",
+        "Privacy Policy"
+      ]
+    },
+    {
+      "block": "cookie_banner_overlay",
+      "lines": [
+        "This website, along with other third-party services, collects personal information and uses cookies or similar technologies for technical purposes. With your consent, these may also be used to enhance your experience, conduct marketing activities, and perform measurement analytics.",
+        "Some of our websites also provide chat functionality, which may collect and process personal data to facilitate communication, improve support services, and enhance user experience.",
+        "For more details about the data and cookies collected by this website and third-party services, please refer to our Privacy and Cookie policies.",
+        "You can freely give, deny, or withdraw your consent at any time by accessing the preferences panel.",
+        "Denying consent may make certain features unavailable.",
+        "Click the “Accept” button to consent.",
+        "Learn more and customize",
+        "Accept"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "what": "Text inside the 5 hero frames: one product page of a fictional store, shown in 5 languages",
+  "date": "2026-12-09",
+  "product_photo": "generated in Canva on 2026-12-09, media id MAHdO87wzK0: a serum dropper bottle with a blank label, no text in the image",
+  "check": "each translation is translated back into English by the AI and compared with the English source; the result is in the back_translation and difference fields",
+  "frames": [
+    {
+      "lang": "en",
+      "switcher": "English · USD",
+      "title": "Hydrating face serum",
+      "description": "Made in small batches. 30 ml dropper bottle.",
+      "price": "$32.00",
+      "button": "Add to cart"
+    },
+    {
+      "lang": "es",
+      "switcher": "Español · EUR",
+      "title": "Sérum facial hidratante",
+      "description": "Elaborado en pequeños lotes. Frasco cuentagotas de 30 ml.",
+      "price": "29,00 €",
+      "button": "Añadir al carrito",
+      "back_translation": {
+        "title": "Hydrating facial serum",
+        "description": "Made in small batches. 30 ml dropper bottle.",
+        "button": "Add to cart"
+      },
+      "difference": "none in meaning"
+    },
+    {
+      "lang": "fr",
+      "switcher": "Français · EUR",
+      "title": "Sérum hydratant visage",
+      "description": "Fabriqué en petites séries. Flacon compte-gouttes de 30 ml.",
+      "price": "29,00 €",
+      "button": "Ajouter au panier",
+      "back_translation": {
+        "title": "Hydrating face serum",
+        "description": "Made in small series. 30 ml dropper bottle.",
+        "button": "Add to basket"
+      },
+      "difference": "none in meaning; \"panier\" (basket) is the usual French word for a shop cart"
+    },
+    {
+      "lang": "de",
+      "switcher": "Deutsch · EUR",
+      "title": "Feuchtigkeitsserum für das Gesicht",
+      "description": "In kleinen Chargen hergestellt. 30-ml-Pipettenflasche.",
+      "price": "29,00 €",
+      "button": "In den Warenkorb",
+      "back_translation": {
+        "title": "Moisture serum for the face",
+        "description": "Made in small batches. 30 ml pipette bottle.",
+        "button": "Into the shopping cart"
+      },
+      "difference": "none in meaning; \"In den Warenkorb\" is the usual German shop button"
+    },
+    {
+      "lang": "ja",
+      "switcher": "日本語 · JPY",
+      "title": "保湿美容液",
+      "description": "少量生産で製造。30mlスポイトボトル。",
+      "price": "¥4,800",
+      "button": "カートに追加",
+      "back_translation": {
+        "title": "Moisturizing beauty serum",
+        "description": "Made in small-lot production. 30 ml dropper bottle.",
+        "button": "Add to cart"
+      },
+      "difference": "the title has no word for \"face\"; 美容液 is the usual Japanese word for a face serum. An earlier draft of the description added ていねいに (carefully), which is not in the English; it was removed"
+    }
+  ]
+}

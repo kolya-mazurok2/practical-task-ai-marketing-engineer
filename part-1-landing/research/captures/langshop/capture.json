@@ -1,0 +1,898 @@
+{
+  "name": "langshop",
+  "url": "https://langshop.io/",
+  "viewports": [
+    {
+      "viewport": "desktop",
+      "width": 1440,
+      "status": 200,
+      "final_url": "https://langshop.io/",
+      "first_screen_media": [
+        {
+          "kind": "img",
+          "src": "https://langshop.io/media/logo/stores/4/LangShop__logo.png",
+          "alt": "LangShop logo.",
+          "natural": [
+            144,
+            144
+          ],
+          "box": {
+            "x": 80,
+            "y": 24,
+            "w": 60,
+            "h": 60
+          },
+          "loading": "eager",
+          "fetchpriority": "high"
+        },
+        {
+          "kind": "img",
+          "src": "https://aheadworks.com/media/.renditions/wysiwyg/badges/badge-shopify-app-store-dark.png",
+          "alt": "Available on Shopify App Store.",
+          "natural": [
+            830,
+            220
+          ],
+          "box": {
+            "x": 100,
+            "y": 465,
+            "w": 151,
+            "h": 40
+          },
+          "loading": null,
+          "fetchpriority": null
+        },
+        {
+          "kind": "img",
+          "src": "https://aheadworks.com/media/.renditions/wysiwyg/badges/adobe-commerce.png",
+          "alt": "Available for Adobe Commerce.",
+          "natural": [
+            762,
+            196
+          ],
+          "box": {
+            "x": 271,
+            "y": 465,
+            "w": 156,
+            "h": 40
+          },
+          "loading": null,
+          "fetchpriority": null
+        },
+        {
+          "kind": "img",
+          "src": "https://langshop.io/media/.renditions/wysiwyg/badges/badge__magento-commerce.png",
+          "alt": "Badge Magento opensource.",
+          "natural": [
+            762,
+            196
+          ],
+          "box": {
+            "x": 447,
+            "y": 465,
+            "w": 156,
+            "h": 40
+          },
+          "loading": null,
+          "fetchpriority": null
+        },
+        {
+          "kind": "img",
+          "src": "https://langshop.io/media/wysiwyg/about-bg-desktop.gif",
+          "alt": "An example of how a translation appears on the page.",
+          "natural": [
+            1276,
+            912
+          ],
+          "box": {
+            "x": 740,
+            "y": 100,
+            "w": 600,
+            "h": 429
+          },
+          "loading": null,
+          "fetchpriority": null
+        },
+        {
+          "kind": "img",
+          "src": "https://langshop.io/static/version1796133877/frontend/Aheadworks/langshop/en_US/images/logos/logo-durex.png",
+          "alt": "Logo Durex.",
+          "natural": [
+            159,
+            65
+          ],
+          "box": {
+            "x": -2030,
+            "y": 792,
+            "w": 158,
+            "h": 65
+          },
+          "loading": null,
+          "fetchpriority": null
+        },
+        {
+          "kind": "img",
+          "src": "https://langshop.io/static/version1796133877/frontend/Aheadworks/langshop/en_US/images/logos/logo-reains.png",
+          "alt": "Logo Reains.",
+          "natural": [
+            135,
+            43
+          ],
+          "box": {
+            "x": -1809,
+            "y": 803,
+            "w": 133,
+            "h": 42
+          },
+          "loading": null,
+          "fetchpriority": null
+        },
+        {
+          "kind": "img",
+          "src": "https://langshop.io/static/version1796133877/frontend/Aheadworks/langshop/en_US/images/logos/logo-canada-goose.png",
+          "alt": "Logo Canada Goose.",
+          "natural": [
+            364,
+            33
+          ],
+          "box": {
+            "x": -1612,
+            "y": 807,
+            "w": 364,
+            "h": 33
+          },
+          "loading": null,
+          "fetchpriority": null
+        },
+        {
+          "kind": "img",
+          "src": "https://langshop.io/static/version1796133877/frontend/Aheadworks/langshop/en_US/images/logos/logo-decathlon.png",
+          "alt": "Logo Decathlon.",
+          "natural": [
+            292,
+            45
+          ],
+          "box": {
+            "x": -1184,
+            "y": 801,
+            "w": 290,
+            "h": 45
+          },
+          "loading": null,
+          "fetchpriority": null
+        },
+        {
+          "kind": "img",
+          "src": "https://langshop.io/static/version1796133877/frontend/Aheadworks/langshop/en_US/images/logos/logo-dior.png",
+          "alt": "Logo Dior.",
+          "natural": [
+            157,
+            68
+          ],
+          "box": {
+            "x": -793,
+            "y": 790,
+            "w": 157,
+            "h": 68
+          },
+          "loading": null,
+          "fetchpriority": null
+        },
+        {
+          "kind": "img",
+          "src": "https://langshop.io/static/version1796133877/frontend/Aheadworks/langshop/en_US/images/logos/logo-hasbro.png",
+          "alt": "Logo Hasbro.",
+          "natural": [
+            160,
+            86
+          ],
+          "box": {
+            "x": -577,
+            "y": 781,
+            "w": 160,
+            "h": 86
+          },
+          "loading": null,
+          "fetchpriority": null
+        },
+        {
+          "kind": "img",
+          "src": "https://langshop.io/static/version1796133877/frontend/Aheadworks/langshop/en_US/images/logos/logo-steve-madden.png",
+          "alt": "Logo Steve Madden.",
+          "natural": [
+            325,
+            49
+          ],
+          "box": {
+            "x": -358,
+            "y": 799,
+            "w": 323,
+            "h": 49
+          },
+          "loading": null,
+          "fetchpriority": null
+        },
+        {
+          "kind": "img",
+          "src": "https://langshop.io/static/version1796133877/frontend/Aheadworks/langshop/en_US/images/logos/logo-paramount-shop.png",
+          "alt": "Logo Paramount Shop.",
+          "natural": [
+            327,
+            63
+          ],
+          "box": {
+            "x": 23,
+            "y": 793,
+            "w": 325,
+            "h": 63
+          },
+          "loading": null,
+          "fetchpriority": null
+        },
+        {
+          "kind": "img",
+          "src": "https://langshop.io/static/version1796133877/frontend/Aheadworks/langshop/en_US/images/logos/logo-lvmh.png",
+          "alt": "Logo lvmh.",
+          "natural": [
+            182,
+            55
+          ],
+          "box": {
+            "x": 461,
+            "y": 796,
+            "w": 182,
+            "h": 55
+          },
+          "loading": null,
+          "fetchpriority": null
+        },
+        {
+          "kind": "img",
+          "src": "https://langshop.io/static/version1796133877/frontend/Aheadworks/langshop/en_US/images/logos/logo-ufc.png",
+          "alt": "Logo ufc.",
+          "natural": [
+            111,
+            39
+          ],
+          "box": {
+            "x": 731,
+            "y": 805,
+            "w": 110,
+            "h": 39
+          },
+          "loading": null,
+          "fetchpriority": null
+        },
+        {
+          "kind": "img",
+          "src": "https://langshop.io/static/version1796133877/frontend/Aheadworks/langshop/en_US/images/logos/logo-loccitane.png",
+          "alt": "Logo L'occitane.",
+          "natural": [
+            276,
+            64
+          ],
+          "box": {
+            "x": 928,
+            "y": 792,
+            "w": 276,
+            "h": 64
+          },
+          "loading": null,
+          "fetchpriority": null
+        },
+        {
+          "kind": "img",
+          "src": "https://langshop.io/static/version1796133877/frontend/Aheadworks/langshop/en_US/images/logos/logo-kraftheinz.png",
+          "alt": "Logo Kraftheinz.",
+          "natural": [
+            284,
+            49
+          ],
+          "box": {
+            "x": 1291,
+            "y": 799,
+            "w": 283,
+            "h": 49
+          },
+          "loading": null,
+          "fetchpriority": null
+        },
+        {
+          "kind": "img",
+          "src": "https://langshop.io/static/version1796133877/frontend/Aheadworks/langshop/en_US/images/logos/logo-durex.png",
+          "alt": "Logo Durex.",
+          "natural": [
+            159,
+            65
+          ],
+          "box": {
+            "x": 1690,
+            "y": 792,
+            "w": 158,
+            "h": 65
+          },
+          "loading": null,
+          "fetchpriority": null
+        },
+        {
+          "kind": "img",
+          "src": "https://langshop.io/static/version1796133877/frontend/Aheadworks/langshop/en_US/images/logos/logo-reains.png",
+          "alt": "Logo Reains.",
+          "natural": [
+            135,
+            43
+          ],
+          "box": {
+            "x": 1911,
+            "y": 803,
+            "w": 133,
+            "h": 42
+          },
+          "loading": null,
+          "fetchpriority": null
+        },
+        {
+          "kind": "img",
+          "src": "https://langshop.io/static/version1796133877/frontend/Aheadworks/langshop/en_US/images/logos/logo-canada-goose.png",
+          "alt": "Logo Canada Goose.",
+          "natural": [
+            364,
+            33
+          ],
+          "box": {
+            "x": 2108,
+            "y": 807,
+            "w": 364,
+            "h": 33
+          },
+          "loading": null,
+          "fetchpriority": null
+        },
+        {
+          "kind": "img",
+          "src": "https://langshop.io/static/version1796133877/frontend/Aheadworks/langshop/en_US/images/logos/logo-decathlon.png",
+          "alt": "Logo Decathlon.",
+          "natural": [
+            292,
+            45
+          ],
+          "box": {
+            "x": 2536,
+            "y": 801,
+            "w": 290,
+            "h": 45
+          },
+          "loading": null,
+          "fetchpriority": null
+        },
+        {
+          "kind": "img",
+          "src": "https://langshop.io/static/version1796133877/frontend/Aheadworks/langshop/en_US/images/logos/logo-dior.png",
+          "alt": "Logo Dior.",
+          "natural": [
+            157,
+            68
+          ],
+          "box": {
+            "x": 2927,
+            "y": 790,
+            "w": 157,
+            "h": 68
+          },
+          "loading": null,
+          "fetchpriority": null
+        },
+        {
+          "kind": "img",
+          "src": "https://langshop.io/static/version1796133877/frontend/Aheadworks/langshop/en_US/images/logos/logo-hasbro.png",
+          "alt": "Logo Hasbro.",
+          "natural": [
+            160,
+            86
+          ],
+          "box": {
+            "x": 3143,
+            "y": 781,
+            "w": 160,
+            "h": 86
+          },
+          "loading": null,
+          "fetchpriority": null
+        },
+        {
+          "kind": "img",
+          "src": "https://langshop.io/static/version1796133877/frontend/Aheadworks/langshop/en_US/images/logos/logo-steve-madden.png",
+          "alt": "Logo Steve Madden.",
+          "natural": [
+            325,
+            49
+          ],
+          "box": {
+            "x": 3362,
+            "y": 799,
+            "w": 323,
+            "h": 49
+          },
+          "loading": null,
+          "fetchpriority": null
+        },
+        {
+          "kind": "img",
+          "src": "https://langshop.io/static/version1796133877/frontend/Aheadworks/langshop/en_US/images/logos/logo-paramount-shop.png",
+          "alt": "Logo Paramount Shop.",
+          "natural": [
+            327,
+            63
+          ],
+          "box": {
+            "x": 3743,
+            "y": 793,
+            "w": 325,
+            "h": 63
+          },
+          "loading": null,
+          "fetchpriority": null
+        },
+        {
+          "kind": "img",
+          "src": "https://langshop.io/static/version1796133877/frontend/Aheadworks/langshop/en_US/images/logos/logo-lvmh.png",
+          "alt": "Logo lvmh.",
+          "natural": [
+            182,
+            55
+          ],
+          "box": {
+            "x": 4181,
+            "y": 796,
+            "w": 182,
+            "h": 55
+          },
+          "loading": null,
+          "fetchpriority": null
+        },
+        {
+          "kind": "img",
+          "src": "https://langshop.io/static/version1796133877/frontend/Aheadworks/langshop/en_US/images/logos/logo-ufc.png",
+          "alt": "Logo ufc.",
+          "natural": [
+            111,
+            39
+          ],
+          "box": {
+            "x": 4451,
+            "y": 805,
+            "w": 110,
+            "h": 39
+          },
+          "loading": null,
+          "fetchpriority": null
+        },
+        {
+          "kind": "img",
+          "src": "https://langshop.io/static/version1796133877/frontend/Aheadworks/langshop/en_US/images/logos/logo-loccitane.png",
+          "alt": "Logo L'occitane.",
+          "natural": [
+            276,
+            64
+          ],
+          "box": {
+            "x": 4648,
+            "y": 792,
+            "w": 276,
+            "h": 64
+          },
+          "loading": null,
+          "fetchpriority": null
+        },
+        {
+          "kind": "img",
+          "src": "https://langshop.io/static/version1796133877/frontend/Aheadworks/langshop/en_US/images/logos/logo-kraftheinz.png",
+          "alt": "Logo Kraftheinz.",
+          "natural": [
+            284,
+            49
+          ],
+          "box": {
+            "x": 5011,
+            "y": 799,
+            "w": 283,
+            "h": 49
+          },
+          "loading": null,
+          "fetchpriority": null
+        },
+        {
+          "kind": "img",
+          "src": "https://langshop.io/static/version1796133877/frontend/Aheadworks/langshop/en_US/images/logos/logo-durex.png",
+          "alt": "Logo Durex.",
+          "natural": [
+            159,
+            65
+          ],
+          "box": {
+            "x": 5410,
+            "y": 792,
+            "w": 158,
+            "h": 65
+          },
+          "loading": null,
+          "fetchpriority": null
+        },
+        {
+          "kind": "img",
+          "src": "https://langshop.io/static/version1796133877/frontend/Aheadworks/langshop/en_US/images/logos/logo-reains.png",
+          "alt": "Logo Reains.",
+          "natural": [
+            135,
+            43
+          ],
+          "box": {
+            "x": 5631,
+            "y": 803,
+            "w": 133,
+            "h": 42
+          },
+          "loading": null,
+          "fetchpriority": null
+        },
+        {
+          "kind": "img",
+          "src": "https://langshop.io/static/version1796133877/frontend/Aheadworks/langshop/en_US/images/logos/logo-canada-goose.png",
+          "alt": "Logo Canada Goose.",
+          "natural": [
+            364,
+            33
+          ],
+          "box": {
+            "x": 5828,
+            "y": 807,
+            "w": 364,
+            "h": 33
+          },
+          "loading": null,
+          "fetchpriority": null
+        },
+        {
+          "kind": "img",
+          "src": "https://langshop.io/static/version1796133877/frontend/Aheadworks/langshop/en_US/images/logos/logo-decathlon.png",
+          "alt": "Logo Decathlon.",
+          "natural": [
+            292,
+            45
+          ],
+          "box": {
+            "x": 6256,
+            "y": 801,
+            "w": 290,
+            "h": 45
+          },
+          "loading": null,
+          "fetchpriority": null
+        },
+        {
+          "kind": "img",
+          "src": "https://aheadworks.com/static/version1714037696/frontend/Aheadworks/store2/en_US/images/AW-Logo.svg",
+          "alt": "logo",
+          "natural": [
+            121,
+            23
+          ],
+          "box": {
+            "x": 232,
+            "y": 597,
+            "w": 121,
+            "h": 23
+          },
+          "loading": null,
+          "fetchpriority": null
+        }
+      ],
+      "page_height": 7446,
+      "horizontal_overflow": false
+    },
+    {
+      "viewport": "mobile",
+      "width": 390,
+      "status": 200,
+      "final_url": "https://langshop.io/",
+      "first_screen_media": [
+        {
+          "kind": "img",
+          "src": "https://langshop.io/media/logo/stores/4/LangShop__logo.png",
+          "alt": "LangShop logo.",
+          "natural": [
+            144,
+            144
+          ],
+          "box": {
+            "x": 15,
+            "y": 0,
+            "w": 60,
+            "h": 60
+          },
+          "loading": "eager",
+          "fetchpriority": "high"
+        },
+        {
+          "kind": "img",
+          "src": "https://aheadworks.com/media/.renditions/wysiwyg/badges/badge-shopify-app-store-dark.png",
+          "alt": "Available on Shopify App Store.",
+          "natural": [
+            830,
+            220
+          ],
+          "box": {
+            "x": 120,
+            "y": 543,
+            "w": 151,
+            "h": 40
+          },
+          "loading": null,
+          "fetchpriority": null
+        },
+        {
+          "kind": "img",
+          "src": "https://aheadworks.com/media/.renditions/wysiwyg/badges/adobe-commerce.png",
+          "alt": "Available for Adobe Commerce.",
+          "natural": [
+            762,
+            196
+          ],
+          "box": {
+            "x": 117,
+            "y": 599,
+            "w": 156,
+            "h": 40
+          },
+          "loading": null,
+          "fetchpriority": null
+        },
+        {
+          "kind": "img",
+          "src": "https://langshop.io/media/.renditions/wysiwyg/badges/badge__magento-commerce.png",
+          "alt": "Badge Magento opensource.",
+          "natural": [
+            762,
+            196
+          ],
+          "box": {
+            "x": 117,
+            "y": 655,
+            "w": 156,
+            "h": 40
+          },
+          "loading": null,
+          "fetchpriority": null
+        },
+        {
+          "kind": "img",
+          "src": "https://langshop.io/media/wysiwyg/about-bg-mobile.gif",
+          "alt": "An example of how a translation appears on the page.",
+          "natural": [
+            800,
+            588
+          ],
+          "box": {
+            "x": 35,
+            "y": 696,
+            "w": 320,
+            "h": 235
+          },
+          "loading": null,
+          "fetchpriority": null
+        },
+        {
+          "kind": "img",
+          "src": "https://aheadworks.com/static/version1714037696/frontend/Aheadworks/store2/en_US/images/AW-Logo.svg",
+          "alt": "logo",
+          "natural": [
+            121,
+            23
+          ],
+          "box": {
+            "x": 8,
+            "y": 309,
+            "w": 121,
+            "h": 23
+          },
+          "loading": null,
+          "fetchpriority": null
+        }
+      ],
+      "page_height": 10849,
+      "horizontal_overflow": false
+    }
+  ],
+  "first_screen_downloads": [
+    {
+      "viewport": "desktop",
+      "kind": "img",
+      "alt": "LangShop logo.",
+      "url": "https://langshop.io/media/logo/stores/4/LangShop__logo.png",
+      "status": 200,
+      "content_type": "image/png",
+      "bytes": 3075,
+      "file": "first-screen-01.png"
+    },
+    {
+      "viewport": "desktop",
+      "kind": "img",
+      "alt": "Available on Shopify App Store.",
+      "url": "https://aheadworks.com/media/.renditions/wysiwyg/badges/badge-shopify-app-store-dark.png",
+      "status": 200,
+      "content_type": "image/png",
+      "bytes": 7079,
+      "file": "first-screen-02.png"
+    },
+    {
+      "viewport": "desktop",
+      "kind": "img",
+      "alt": "Available for Adobe Commerce.",
+      "url": "https://aheadworks.com/media/.renditions/wysiwyg/badges/adobe-commerce.png",
+      "status": 200,
+      "content_type": "image/png",
+      "bytes": 17640,
+      "file": "first-screen-03.png"
+    },
+    {
+      "viewport": "desktop",
+      "kind": "img",
+      "alt": "Badge Magento opensource.",
+      "url": "https://langshop.io/media/.renditions/wysiwyg/badges/badge__magento-commerce.png",
+      "status": 200,
+      "content_type": "image/png",
+      "bytes": 35754,
+      "file": "first-screen-04.png"
+    },
+    {
+      "viewport": "desktop",
+      "kind": "img",
+      "alt": "An example of how a translation appears on the page.",
+      "url": "https://langshop.io/media/wysiwyg/about-bg-desktop.gif",
+      "status": 200,
+      "content_type": "image/gif",
+      "bytes": 189325,
+      "file": "first-screen-05.gif"
+    },
+    {
+      "viewport": "desktop",
+      "kind": "img",
+      "alt": "Logo Durex.",
+      "url": "https://langshop.io/static/version1796133877/frontend/Aheadworks/langshop/en_US/images/logos/logo-durex.png",
+      "status": 200,
+      "content_type": "image/png",
+      "bytes": 3526,
+      "file": "first-screen-06.png"
+    },
+    {
+      "viewport": "desktop",
+      "kind": "img",
+      "alt": "Logo Reains.",
+      "url": "https://langshop.io/static/version1796133877/frontend/Aheadworks/langshop/en_US/images/logos/logo-reains.png",
+      "status": 200,
+      "content_type": "image/png",
+      "bytes": 2748,
+      "file": "first-screen-07.png"
+    },
+    {
+      "viewport": "desktop",
+      "kind": "img",
+      "alt": "Logo Canada Goose.",
+      "url": "https://langshop.io/static/version1796133877/frontend/Aheadworks/langshop/en_US/images/logos/logo-canada-goose.png",
+      "status": 200,
+      "content_type": "image/png",
+      "bytes": 7450,
+      "file": "first-screen-08.png"
+    },
+    {
+      "viewport": "desktop",
+      "kind": "img",
+      "alt": "Logo Decathlon.",
+      "url": "https://langshop.io/static/version1796133877/frontend/Aheadworks/langshop/en_US/images/logos/logo-decathlon.png",
+      "status": 200,
+      "content_type": "image/png",
+      "bytes": 3363,
+      "file": "first-screen-09.png"
+    },
+    {
+      "viewport": "desktop",
+      "kind": "img",
+      "alt": "Logo Dior.",
+      "url": "https://langshop.io/static/version1796133877/frontend/Aheadworks/langshop/en_US/images/logos/logo-dior.png",
+      "status": 200,
+      "content_type": "image/png",
+      "bytes": 3015,
+      "file": "first-screen-10.png"
+    },
+    {
+      "viewport": "desktop",
+      "kind": "img",
+      "alt": "Logo Hasbro.",
+      "url": "https://langshop.io/static/version1796133877/frontend/Aheadworks/langshop/en_US/images/logos/logo-hasbro.png",
+      "status": 200,
+      "content_type": "image/png",
+      "bytes": 4732,
+      "file": "first-screen-11.png"
+    },
+    {
+      "viewport": "desktop",
+      "kind": "img",
+      "alt": "Logo Steve Madden.",
+      "url": "https://langshop.io/static/version1796133877/frontend/Aheadworks/langshop/en_US/images/logos/logo-steve-madden.png",
+      "status": 200,
+      "content_type": "image/png",
+      "bytes": 4102,
+      "file": "first-screen-12.png"
+    },
+    {
+      "viewport": "desktop",
+      "kind": "img",
+      "alt": "Logo Paramount Shop.",
+      "url": "https://langshop.io/static/version1796133877/frontend/Aheadworks/langshop/en_US/images/logos/logo-paramount-shop.png",
+      "status": 200,
+      "content_type": "image/png",
+      "bytes": 10043,
+      "file": "first-screen-13.png"
+    },
+    {
+      "viewport": "desktop",
+      "kind": "img",
+      "alt": "Logo lvmh.",
+      "url": "https://langshop.io/static/version1796133877/frontend/Aheadworks/langshop/en_US/images/logos/logo-lvmh.png",
+      "status": 200,
+      "content_type": "image/png",
+      "bytes": 2512,
+      "file": "first-screen-14.png"
+    },
+    {
+      "viewport": "desktop",
+      "kind": "img",
+      "alt": "Logo ufc.",
+      "url": "https://langshop.io/static/version1796133877/frontend/Aheadworks/langshop/en_US/images/logos/logo-ufc.png",
+      "status": 200,
+      "content_type": "image/png",
+      "bytes": 1758,
+      "file": "first-screen-15.png"
+    },
+    {
+      "viewport": "desktop",
+      "kind": "img",
+      "alt": "Logo L'occitane.",
+      "url": "https://langshop.io/static/version1796133877/frontend/Aheadworks/langshop/en_US/images/logos/logo-loccitane.png",
+      "status": 200,
+      "content_type": "image/png",
+      "bytes": 6192,
+      "file": "first-screen-16.png"
+    },
+    {
+      "viewport": "desktop",
+      "kind": "img",
+      "alt": "Logo Kraftheinz.",
+      "url": "https://langshop.io/static/version1796133877/frontend/Aheadworks/langshop/en_US/images/logos/logo-kraftheinz.png",
+      "status": 200,
+      "content_type": "image/png",
+      "bytes": 6878,
+      "file": "first-screen-17.png"
+    },
+    {
+      "viewport": "desktop",
+      "kind": "img",
+      "alt": "logo",
+      "url": "https://aheadworks.com/static/version1714037696/frontend/Aheadworks/store2/en_US/images/AW-Logo.svg",
+      "status": 200,
+      "content_type": "image/svg+xml",
+      "bytes": 10278,
+      "file": "first-screen-18.svg"
+    },
+    {
+      "viewport": "mobile",
+      "kind": "img",
+      "alt": "An example of how a translation appears on the page.",
+      "url": "https://langshop.io/media/wysiwyg/about-bg-mobile.gif",
+      "status": 200,
+      "content_type": "image/gif",
+      "bytes": 94172,
+      "file": "first-screen-19.gif"
+    }
+  ]
+}

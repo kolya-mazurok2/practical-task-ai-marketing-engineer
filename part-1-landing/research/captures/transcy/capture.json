@@ -1,0 +1,1019 @@
+{
+  "name": "transcy",
+  "url": "https://transcy.io/",
+  "viewports": [
+    {
+      "viewport": "desktop",
+      "width": 1440,
+      "status": 200,
+      "final_url": "https://transcy.io/",
+      "first_screen_media": [
+        {
+          "kind": "img",
+          "src": "https://transcy.io/wp-content/uploads/2025/06/logo-1.svg",
+          "alt": "Transcy",
+          "natural": [
+            246,
+            50
+          ],
+          "box": {
+            "x": 160,
+            "y": 31,
+            "w": 134,
+            "h": 38
+          },
+          "loading": "eager",
+          "fetchpriority": "high"
+        },
+        {
+          "kind": "img",
+          "src": "https://transcy.io/wp-content/uploads/2025/12/shopify-logo.webp",
+          "alt": "The only localization solution featured by",
+          "natural": [
+            303,
+            87
+          ],
+          "box": {
+            "x": 802,
+            "y": 135,
+            "w": 70,
+            "h": 20
+          },
+          "loading": "eager",
+          "fetchpriority": null
+        },
+        {
+          "kind": "img",
+          "src": "https://transcy.io/wp-content/themes/transcyv2/assets/images/icons/info-circle.svg",
+          "alt": "Info",
+          "natural": [
+            24,
+            24
+          ],
+          "box": {
+            "x": 880,
+            "y": 135,
+            "w": 18,
+            "h": 20
+          },
+          "loading": "eager",
+          "fetchpriority": null
+        },
+        {
+          "kind": "img",
+          "src": "https://transcy.io/wp-content/uploads/2025/12/shopify-gem-icon.svg",
+          "alt": "Built for Shopify",
+          "natural": [
+            28,
+            24
+          ],
+          "box": {
+            "x": 570,
+            "y": 485,
+            "w": 24,
+            "h": 24
+          },
+          "loading": "eager",
+          "fetchpriority": null
+        },
+        {
+          "kind": "img",
+          "src": "https://transcy.io/wp-content/uploads/2025/12/g2-logo.svg",
+          "alt": "Regional Leader",
+          "natural": [
+            24,
+            24
+          ],
+          "box": {
+            "x": 732,
+            "y": 485,
+            "w": 24,
+            "h": 24
+          },
+          "loading": "eager",
+          "fetchpriority": null
+        },
+        {
+          "kind": "img",
+          "src": "https://transcy.io/wp-content/themes/transcyv2/assets/images/home/line-tree.svg",
+          "alt": "expand",
+          "natural": [
+            959,
+            110
+          ],
+          "box": {
+            "x": 287,
+            "y": 767,
+            "w": 866,
+            "h": 99
+          },
+          "loading": "lazy",
+          "fetchpriority": null
+        }
+      ],
+      "page_height": 10247,
+      "horizontal_overflow": false
+    },
+    {
+      "viewport": "mobile",
+      "width": 390,
+      "status": 200,
+      "final_url": "https://transcy.io/",
+      "first_screen_media": [
+        {
+          "kind": "img",
+          "src": "https://transcy.io/wp-content/uploads/2025/06/logo-1.svg",
+          "alt": "Transcy",
+          "natural": [
+            246,
+            50
+          ],
+          "box": {
+            "x": 16,
+            "y": 36,
+            "w": 134,
+            "h": 38
+          },
+          "loading": "eager",
+          "fetchpriority": "high"
+        },
+        {
+          "kind": "img",
+          "src": "https://transcy.io/wp-content/themes/transcyv2/assets/images/header/hamburger-icon.svg",
+          "alt": "Hamburger menu icon",
+          "natural": [
+            24,
+            24
+          ],
+          "box": {
+            "x": 350,
+            "y": 42,
+            "w": 24,
+            "h": 24
+          },
+          "loading": null,
+          "fetchpriority": null
+        },
+        {
+          "kind": "img",
+          "src": "https://transcy.io/wp-content/themes/transcyv2/assets/images/header/arrow-right-icon.svg",
+          "alt": "arrow-right",
+          "natural": [
+            24,
+            24
+          ],
+          "box": {
+            "x": 742,
+            "y": 112,
+            "w": 24,
+            "h": 24
+          },
+          "loading": null,
+          "fetchpriority": null
+        },
+        {
+          "kind": "img",
+          "src": "https://transcy.io/wp-content/themes/transcyv2/assets/images/header/arrow-right-icon.svg",
+          "alt": "arrow-right",
+          "natural": [
+            24,
+            24
+          ],
+          "box": {
+            "x": 742,
+            "y": 179,
+            "w": 24,
+            "h": 24
+          },
+          "loading": null,
+          "fetchpriority": null
+        },
+        {
+          "kind": "img",
+          "src": "https://transcy.io/wp-content/themes/transcyv2/assets/images/header/arrow-right-icon.svg",
+          "alt": "arrow-right",
+          "natural": [
+            24,
+            24
+          ],
+          "box": {
+            "x": 742,
+            "y": 313,
+            "w": 24,
+            "h": 24
+          },
+          "loading": null,
+          "fetchpriority": null
+        },
+        {
+          "kind": "img",
+          "src": "https://transcy.io/wp-content/themes/transcyv2/assets/images/header/arrow-right-icon.svg",
+          "alt": "arrow-right",
+          "natural": [
+            24,
+            24
+          ],
+          "box": {
+            "x": 742,
+            "y": 380,
+            "w": 24,
+            "h": 24
+          },
+          "loading": null,
+          "fetchpriority": null
+        },
+        {
+          "kind": "img",
+          "src": "https://transcy.io/wp-content/uploads/2026/01/Capa_1.svg",
+          "alt": "Newcomers",
+          "natural": [
+            20,
+            20
+          ],
+          "box": {
+            "x": 804,
+            "y": 112,
+            "w": 20,
+            "h": 20
+          },
+          "loading": null,
+          "fetchpriority": null
+        },
+        {
+          "kind": "img",
+          "src": "https://transcy.io/wp-content/uploads/2026/01/scaling.svg",
+          "alt": "Scaling Businesses",
+          "natural": [
+            20,
+            18
+          ],
+          "box": {
+            "x": 804,
+            "y": 221,
+            "w": 20,
+            "h": 18
+          },
+          "loading": null,
+          "fetchpriority": null
+        },
+        {
+          "kind": "img",
+          "src": "https://transcy.io/wp-content/uploads/2026/01/established.svg",
+          "alt": "Established Enterprises",
+          "natural": [
+            20,
+            20
+          ],
+          "box": {
+            "x": 804,
+            "y": 352,
+            "w": 20,
+            "h": 20
+          },
+          "loading": null,
+          "fetchpriority": null
+        },
+        {
+          "kind": "img",
+          "src": "https://transcy.io/wp-content/uploads/2026/01/translation.svg",
+          "alt": "Translation",
+          "natural": [
+            20,
+            20
+          ],
+          "box": {
+            "x": 804,
+            "y": 112,
+            "w": 20,
+            "h": 20
+          },
+          "loading": null,
+          "fetchpriority": null
+        },
+        {
+          "kind": "img",
+          "src": "https://transcy.io/wp-content/uploads/2026/01/translation.svg",
+          "alt": "icon",
+          "natural": [
+            20,
+            20
+          ],
+          "box": {
+            "x": 812,
+            "y": 232,
+            "w": 20,
+            "h": 20
+          },
+          "loading": null,
+          "fetchpriority": null
+        },
+        {
+          "kind": "img",
+          "src": "https://transcy.io/wp-content/uploads/2026/01/multi-seo.svg",
+          "alt": "icon",
+          "natural": [
+            20,
+            20
+          ],
+          "box": {
+            "x": 812,
+            "y": 280,
+            "w": 20,
+            "h": 20
+          },
+          "loading": null,
+          "fetchpriority": null
+        },
+        {
+          "kind": "img",
+          "src": "https://transcy.io/wp-content/uploads/2026/01/accuracy.svg",
+          "alt": "icon",
+          "natural": [
+            48,
+            48
+          ],
+          "box": {
+            "x": 806,
+            "y": 322,
+            "w": 32,
+            "h": 32
+          },
+          "loading": null,
+          "fetchpriority": null
+        },
+        {
+          "kind": "img",
+          "src": "https://transcy.io/wp-content/uploads/2026/01/switcher.svg",
+          "alt": "icon",
+          "natural": [
+            20,
+            20
+          ],
+          "box": {
+            "x": 812,
+            "y": 376,
+            "w": 20,
+            "h": 20
+          },
+          "loading": null,
+          "fetchpriority": null
+        },
+        {
+          "kind": "img",
+          "src": "https://transcy.io/wp-content/themes/transcyv2/assets/images/header/arrow-left-icon.svg",
+          "alt": "arrow",
+          "natural": [
+            24,
+            24
+          ],
+          "box": {
+            "x": 1010,
+            "y": 426,
+            "w": 18,
+            "h": 18
+          },
+          "loading": null,
+          "fetchpriority": null
+        },
+        {
+          "kind": "img",
+          "src": "https://transcy.io/wp-content/uploads/2026/01/currency.svg",
+          "alt": "Currency Converter",
+          "natural": [
+            20,
+            18
+          ],
+          "box": {
+            "x": 804,
+            "y": 486,
+            "w": 20,
+            "h": 18
+          },
+          "loading": null,
+          "fetchpriority": null
+        },
+        {
+          "kind": "img",
+          "src": "https://transcy.io/wp-content/uploads/2026/01/currency.svg",
+          "alt": "icon",
+          "natural": [
+            20,
+            18
+          ],
+          "box": {
+            "x": 812,
+            "y": 606,
+            "w": 20,
+            "h": 18
+          },
+          "loading": null,
+          "fetchpriority": null
+        },
+        {
+          "kind": "img",
+          "src": "https://transcy.io/wp-content/uploads/2026/01/case-study.svg",
+          "alt": "icon",
+          "natural": [
+            20,
+            20
+          ],
+          "box": {
+            "x": 812,
+            "y": 653,
+            "w": 20,
+            "h": 20
+          },
+          "loading": null,
+          "fetchpriority": null
+        },
+        {
+          "kind": "img",
+          "src": "https://transcy.io/wp-content/themes/transcyv2/assets/images/header/arrow-left-icon.svg",
+          "alt": "arrow",
+          "natural": [
+            24,
+            24
+          ],
+          "box": {
+            "x": 1034,
+            "y": 703,
+            "w": 18,
+            "h": 18
+          },
+          "loading": null,
+          "fetchpriority": null
+        },
+        {
+          "kind": "img",
+          "src": "https://transcy.io/wp-content/uploads/2026/01/multi-seo.svg",
+          "alt": "Multilingual SEO",
+          "natural": [
+            20,
+            20
+          ],
+          "box": {
+            "x": 804,
+            "y": 550,
+            "w": 20,
+            "h": 20
+          },
+          "loading": null,
+          "fetchpriority": null
+        },
+        {
+          "kind": "img",
+          "src": "https://transcy.io/wp-content/uploads/2026/01/switcher.svg",
+          "alt": "Language & Currency Switcher",
+          "natural": [
+            20,
+            20
+          ],
+          "box": {
+            "x": 804,
+            "y": 658,
+            "w": 20,
+            "h": 20
+          },
+          "loading": null,
+          "fetchpriority": null
+        },
+        {
+          "kind": "img",
+          "src": "https://transcy.io/wp-content/uploads/2026/01/integration.svg",
+          "alt": "Integration",
+          "natural": [
+            20,
+            20
+          ],
+          "box": {
+            "x": 804,
+            "y": 766,
+            "w": 20,
+            "h": 20
+          },
+          "loading": null,
+          "fetchpriority": null
+        },
+        {
+          "kind": "img",
+          "src": "https://transcy.io/wp-content/uploads/2026/01/blog.svg",
+          "alt": "Blogs & Product Updates",
+          "natural": [
+            20,
+            20
+          ],
+          "box": {
+            "x": 804,
+            "y": 156,
+            "w": 20,
+            "h": 20
+          },
+          "loading": null,
+          "fetchpriority": null
+        },
+        {
+          "kind": "img",
+          "src": "https://transcy.io/wp-content/uploads/2026/01/case-study.svg",
+          "alt": "Customer Stories",
+          "natural": [
+            20,
+            20
+          ],
+          "box": {
+            "x": 804,
+            "y": 264,
+            "w": 20,
+            "h": 20
+          },
+          "loading": null,
+          "fetchpriority": null
+        },
+        {
+          "kind": "img",
+          "src": "https://transcy.io/wp-content/uploads/2026/01/demo-store.svg",
+          "alt": "Demo Store",
+          "natural": [
+            20,
+            20
+          ],
+          "box": {
+            "x": 804,
+            "y": 372,
+            "w": 20,
+            "h": 20
+          },
+          "loading": null,
+          "fetchpriority": null
+        },
+        {
+          "kind": "img",
+          "src": "https://transcy.io/wp-content/uploads/2026/01/help-center.svg",
+          "alt": "Help Center",
+          "natural": [
+            20,
+            20
+          ],
+          "box": {
+            "x": 804,
+            "y": 480,
+            "w": 20,
+            "h": 20
+          },
+          "loading": null,
+          "fetchpriority": null
+        },
+        {
+          "kind": "img",
+          "src": "https://transcy.io/wp-content/uploads/2026/02/about-us-icon.svg",
+          "alt": "About us",
+          "natural": [
+            32,
+            32
+          ],
+          "box": {
+            "x": 798,
+            "y": 642,
+            "w": 32,
+            "h": 32
+          },
+          "loading": null,
+          "fetchpriority": null
+        },
+        {
+          "kind": "img",
+          "src": "https://transcy.io/wp-content/uploads/2026/02/achievement-icon.svg",
+          "alt": "Achievement",
+          "natural": [
+            32,
+            32
+          ],
+          "box": {
+            "x": 798,
+            "y": 750,
+            "w": 32,
+            "h": 32
+          },
+          "loading": null,
+          "fetchpriority": null
+        },
+        {
+          "kind": "img",
+          "src": "https://transcy.io/wp-content/uploads/2026/01/our-partners.svg",
+          "alt": "Our Partners",
+          "natural": [
+            20,
+            20
+          ],
+          "box": {
+            "x": 804,
+            "y": 156,
+            "w": 20,
+            "h": 20
+          },
+          "loading": null,
+          "fetchpriority": null
+        },
+        {
+          "kind": "img",
+          "src": "https://transcy.io/wp-content/uploads/2026/01/partnership-program.svg",
+          "alt": "Partnership Program",
+          "natural": [
+            20,
+            20
+          ],
+          "box": {
+            "x": 804,
+            "y": 264,
+            "w": 20,
+            "h": 20
+          },
+          "loading": null,
+          "fetchpriority": null
+        },
+        {
+          "kind": "img",
+          "src": "https://transcy.io/wp-content/uploads/2026/01/scaling.svg",
+          "alt": "Contact Us",
+          "natural": [
+            20,
+            18
+          ],
+          "box": {
+            "x": 804,
+            "y": 433,
+            "w": 20,
+            "h": 18
+          },
+          "loading": null,
+          "fetchpriority": null
+        },
+        {
+          "kind": "img",
+          "src": "https://transcy.io/wp-content/uploads/2025/12/shopify-logo.webp",
+          "alt": "The only localization solution featured by",
+          "natural": [
+            303,
+            87
+          ],
+          "box": {
+            "x": 257,
+            "y": 133,
+            "w": 70,
+            "h": 20
+          },
+          "loading": "eager",
+          "fetchpriority": null
+        },
+        {
+          "kind": "img",
+          "src": "https://transcy.io/wp-content/themes/transcyv2/assets/images/icons/info-circle.svg",
+          "alt": "Info",
+          "natural": [
+            24,
+            24
+          ],
+          "box": {
+            "x": 335,
+            "y": 133,
+            "w": 18,
+            "h": 20
+          },
+          "loading": "eager",
+          "fetchpriority": null
+        },
+        {
+          "kind": "img",
+          "src": "https://transcy.io/wp-content/uploads/2025/12/shopify-gem-icon.svg",
+          "alt": "Built for Shopify",
+          "natural": [
+            28,
+            24
+          ],
+          "box": {
+            "x": 60,
+            "y": 545,
+            "w": 24,
+            "h": 24
+          },
+          "loading": "eager",
+          "fetchpriority": null
+        },
+        {
+          "kind": "img",
+          "src": "https://transcy.io/wp-content/uploads/2025/12/g2-logo.svg",
+          "alt": "Regional Leader",
+          "natural": [
+            24,
+            24
+          ],
+          "box": {
+            "x": 207,
+            "y": 545,
+            "w": 24,
+            "h": 24
+          },
+          "loading": "eager",
+          "fetchpriority": null
+        },
+        {
+          "kind": "img",
+          "src": "https://transcy.io/wp-content/themes/transcyv2/assets/images/home/line-tree-mobile.svg",
+          "alt": "expand",
+          "natural": [
+            375,
+            110
+          ],
+          "box": {
+            "x": 16,
+            "y": 808,
+            "w": 375,
+            "h": 110
+          },
+          "loading": "lazy",
+          "fetchpriority": null
+        }
+      ],
+      "page_height": 11745,
+      "horizontal_overflow": false
+    }
+  ],
+  "og_image": {
+    "url": "https://transcy.io/wp-content/uploads/2026/03/shopify-translation-app-transcy.jpg",
+    "status": 200,
+    "content_type": "image/jpeg",
+    "bytes": 160989,
+    "file": "og-image.jpg"
+  },
+  "first_screen_downloads": [
+    {
+      "viewport": "desktop",
+      "kind": "img",
+      "alt": "Transcy",
+      "url": "https://transcy.io/wp-content/uploads/2025/06/logo-1.svg",
+      "status": 200,
+      "content_type": "image/svg+xml",
+      "bytes": 8538,
+      "file": "first-screen-01.svg"
+    },
+    {
+      "viewport": "desktop",
+      "kind": "img",
+      "alt": "The only localization solution featured by",
+      "url": "https://transcy.io/wp-content/uploads/2025/12/shopify-logo.webp",
+      "status": 200,
+      "content_type": "image/webp",
+      "bytes": 2892,
+      "file": "first-screen-02.webp"
+    },
+    {
+      "viewport": "desktop",
+      "kind": "img",
+      "alt": "Info",
+      "url": "https://transcy.io/wp-content/themes/transcyv2/assets/images/icons/info-circle.svg",
+      "status": 200,
+      "content_type": "image/svg+xml",
+      "bytes": 336,
+      "file": "first-screen-03.svg"
+    },
+    {
+      "viewport": "desktop",
+      "kind": "img",
+      "alt": "Built for Shopify",
+      "url": "https://transcy.io/wp-content/uploads/2025/12/shopify-gem-icon.svg",
+      "status": 200,
+      "content_type": "image/svg+xml",
+      "bytes": 1086,
+      "file": "first-screen-04.svg"
+    },
+    {
+      "viewport": "desktop",
+      "kind": "img",
+      "alt": "Regional Leader",
+      "url": "https://transcy.io/wp-content/uploads/2025/12/g2-logo.svg",
+      "status": 200,
+      "content_type": "image/svg+xml",
+      "bytes": 2048,
+      "file": "first-screen-05.svg"
+    },
+    {
+      "viewport": "desktop",
+      "kind": "img",
+      "alt": "expand",
+      "url": "https://transcy.io/wp-content/themes/transcyv2/assets/images/home/line-tree.svg",
+      "status": 200,
+      "content_type": "image/svg+xml",
+      "bytes": 3050,
+      "file": "first-screen-06.svg"
+    },
+    {
+      "viewport": "mobile",
+      "kind": "img",
+      "alt": "Hamburger menu icon",
+      "url": "https://transcy.io/wp-content/themes/transcyv2/assets/images/header/hamburger-icon.svg",
+      "status": 200,
+      "content_type": "image/svg+xml",
+      "bytes": 278,
+      "file": "first-screen-07.svg"
+    },
+    {
+      "viewport": "mobile",
+      "kind": "img",
+      "alt": "arrow-right",
+      "url": "https://transcy.io/wp-content/themes/transcyv2/assets/images/header/arrow-right-icon.svg",
+      "status": 200,
+      "content_type": "image/svg+xml",
+      "bytes": 208,
+      "file": "first-screen-08.svg"
+    },
+    {
+      "viewport": "mobile",
+      "kind": "img",
+      "alt": "Newcomers",
+      "url": "https://transcy.io/wp-content/uploads/2026/01/Capa_1.svg",
+      "status": 200,
+      "content_type": "image/svg+xml",
+      "bytes": 1352,
+      "file": "first-screen-09.svg"
+    },
+    {
+      "viewport": "mobile",
+      "kind": "img",
+      "alt": "Scaling Businesses",
+      "url": "https://transcy.io/wp-content/uploads/2026/01/scaling.svg",
+      "status": 200,
+      "content_type": "image/svg+xml",
+      "bytes": 1335,
+      "file": "first-screen-10.svg"
+    },
+    {
+      "viewport": "mobile",
+      "kind": "img",
+      "alt": "Established Enterprises",
+      "url": "https://transcy.io/wp-content/uploads/2026/01/established.svg",
+      "status": 200,
+      "content_type": "image/svg+xml",
+      "bytes": 3104,
+      "file": "first-screen-11.svg"
+    },
+    {
+      "viewport": "mobile",
+      "kind": "img",
+      "alt": "Translation",
+      "url": "https://transcy.io/wp-content/uploads/2026/01/translation.svg",
+      "status": 200,
+      "content_type": "image/svg+xml",
+      "bytes": 2393,
+      "file": "first-screen-12.svg"
+    },
+    {
+      "viewport": "mobile",
+      "kind": "img",
+      "alt": "icon",
+      "url": "https://transcy.io/wp-content/uploads/2026/01/multi-seo.svg",
+      "status": 200,
+      "content_type": "image/svg+xml",
+      "bytes": 1650,
+      "file": "first-screen-13.svg"
+    },
+    {
+      "viewport": "mobile",
+      "kind": "img",
+      "alt": "icon",
+      "url": "https://transcy.io/wp-content/uploads/2026/01/accuracy.svg",
+      "status": 200,
+      "content_type": "image/svg+xml",
+      "bytes": 2324,
+      "file": "first-screen-14.svg"
+    },
+    {
+      "viewport": "mobile",
+      "kind": "img",
+      "alt": "icon",
+      "url": "https://transcy.io/wp-content/uploads/2026/01/switcher.svg",
+      "status": 200,
+      "content_type": "image/svg+xml",
+      "bytes": 504,
+      "file": "first-screen-15.svg"
+    },
+    {
+      "viewport": "mobile",
+      "kind": "img",
+      "alt": "arrow",
+      "url": "https://transcy.io/wp-content/themes/transcyv2/assets/images/header/arrow-left-icon.svg",
+      "status": 200,
+      "content_type": "image/svg+xml",
+      "bytes": 223,
+      "file": "first-screen-16.svg"
+    },
+    {
+      "viewport": "mobile",
+      "kind": "img",
+      "alt": "Currency Converter",
+      "url": "https://transcy.io/wp-content/uploads/2026/01/currency.svg",
+      "status": 200,
+      "content_type": "image/svg+xml",
+      "bytes": 3577,
+      "file": "first-screen-17.svg"
+    },
+    {
+      "viewport": "mobile",
+      "kind": "img",
+      "alt": "icon",
+      "url": "https://transcy.io/wp-content/uploads/2026/01/case-study.svg",
+      "status": 200,
+      "content_type": "image/svg+xml",
+      "bytes": 3492,
+      "file": "first-screen-18.svg"
+    },
+    {
+      "viewport": "mobile",
+      "kind": "img",
+      "alt": "Integration",
+      "url": "https://transcy.io/wp-content/uploads/2026/01/integration.svg",
+      "status": 200,
+      "content_type": "image/svg+xml",
+      "bytes": 1690,
+      "file": "first-screen-19.svg"
+    },
+    {
+      "viewport": "mobile",
+      "kind": "img",
+      "alt": "Blogs & Product Updates",
+      "url": "https://transcy.io/wp-content/uploads/2026/01/blog.svg",
+      "status": 200,
+      "content_type": "image/svg+xml",
+      "bytes": 2201,
+      "file": "first-screen-20.svg"
+    },
+    {
+      "viewport": "mobile",
+      "kind": "img",
+      "alt": "Demo Store",
+      "url": "https://transcy.io/wp-content/uploads/2026/01/demo-store.svg",
+      "status": 200,
+      "content_type": "image/svg+xml",
+      "bytes": 2154,
+      "file": "first-screen-21.svg"
+    },
+    {
+      "viewport": "mobile",
+      "kind": "img",
+      "alt": "Help Center",
+      "url": "https://transcy.io/wp-content/uploads/2026/01/help-center.svg",
+      "status": 200,
+      "content_type": "image/svg+xml",
+      "bytes": 1347,
+      "file": "first-screen-22.svg"
+    },
+    {
+      "viewport": "mobile",
+      "kind": "img",
+      "alt": "About us",
+      "url": "https://transcy.io/wp-content/uploads/2026/02/about-us-icon.svg",
+      "status": 200,
+      "content_type": "image/svg+xml",
+      "bytes": 1198,
+      "file": "first-screen-23.svg"
+    },
+    {
+      "viewport": "mobile",
+      "kind": "img",
+      "alt": "Achievement",
+      "url": "https://transcy.io/wp-content/uploads/2026/02/achievement-icon.svg",
+      "status": 200,
+      "content_type": "image/svg+xml",
+      "bytes": 2624,
+      "file": "first-screen-24.svg"
+    },
+    {
+      "viewport": "mobile",
+      "kind": "img",
+      "alt": "Our Partners",
+      "url": "https://transcy.io/wp-content/uploads/2026/01/our-partners.svg",
+      "status": 200,
+      "content_type": "image/svg+xml",
+      "bytes": 6242,
+      "file": "first-screen-25.svg"
+    },
+    {
+      "viewport": "mobile",
+      "kind": "img",
+      "alt": "Partnership Program",
+      "url": "https://transcy.io/wp-content/uploads/2026/01/partnership-program.svg",
+      "status": 200,
+      "content_type": "image/svg+xml",
+      "bytes": 1833,
+      "file": "first-screen-26.svg"
+    },
+    {
+      "viewport": "mobile",
+      "kind": "img",
+      "alt": "expand",
+      "url": "https://transcy.io/wp-content/themes/transcyv2/assets/images/home/line-tree-mobile.svg",
+      "status": 200,
+      "content_type": "image/svg+xml",
+      "bytes": 3012,
+      "file": "first-screen-27.svg"
+    }
+  ]
+}

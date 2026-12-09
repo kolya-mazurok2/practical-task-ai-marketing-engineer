@@ -1,0 +1,160 @@
+{
+  "title": "Transcy: Shopify Translation App",
+  "lang": "en-US",
+  "tags": [
+    {
+      "tag": "meta",
+      "http-equiv": "origin-trial",
+      "content": "A7vZI3v+Gz7JfuRolKNM4Aff6zaGuT7X0mf3wtoZTnKv6497cVMnhy03KDqX7kBz/q/iidW7srW31oQbBt4VhgoAAACUeyJvcmlnaW4iOiJodHRwczovL3d3dy5nb29nbGUuY29tOjQ0MyIsImZlYXR1cmUiOiJEaXNhYmxlVGhpcmRQYXJ0eVN0b3JhZ2VQYXJ0aXRpb25pbmczIiwiZXhwaXJ5IjoxNzU3OTgwODAwLCJpc1N1YmRvbWFpbiI6dHJ1ZSwiaXNUaGlyZFBhcnR5Ijp0cnVlfQ=="
+    },
+    {
+      "tag": "meta",
+      "http-equiv": "origin-trial",
+      "content": "A7vZI3v+Gz7JfuRolKNM4Aff6zaGuT7X0mf3wtoZTnKv6497cVMnhy03KDqX7kBz/q/iidW7srW31oQbBt4VhgoAAACUeyJvcmlnaW4iOiJodHRwczovL3d3dy5nb29nbGUuY29tOjQ0MyIsImZlYXR1cmUiOiJEaXNhYmxlVGhpcmRQYXJ0eVN0b3JhZ2VQYXJ0aXRpb25pbmczIiwiZXhwaXJ5IjoxNzU3OTgwODAwLCJpc1N1YmRvbWFpbiI6dHJ1ZSwiaXNUaGlyZFBhcnR5Ijp0cnVlfQ=="
+    },
+    {
+      "tag": "meta",
+      "charset": "UTF-8"
+    },
+    {
+      "tag": "meta",
+      "name": "viewport",
+      "content": "width=device-width, initial-scale=1, maximum-scale=1"
+    },
+    {
+      "tag": "meta",
+      "name": "description",
+      "content": "Translate your Shopify store into any language and currency with the best Shopify translation app – featuring AI translation, multilingual SEO, and currency conversion."
+    },
+    {
+      "tag": "meta",
+      "name": "robots",
+      "content": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "tag": "link",
+      "rel": "canonical",
+      "href": "https://transcy.io/"
+    },
+    {
+      "tag": "meta",
+      "property": "og:locale",
+      "content": "en_US"
+    },
+    {
+      "tag": "meta",
+      "property": "og:type",
+      "content": "website"
+    },
+    {
+      "tag": "meta",
+      "property": "og:title",
+      "content": "Transcy: Shopify Translation App"
+    },
+    {
+      "tag": "meta",
+      "property": "og:description",
+      "content": "Translate your Shopify store into any language and currency with the best Shopify translation app – featuring AI translation, multilingual SEO, and currency conversion."
+    },
+    {
+      "tag": "meta",
+      "property": "og:url",
+      "content": "https://transcy.io/"
+    },
+    {
+      "tag": "meta",
+      "property": "og:site_name",
+      "content": "Transcy"
+    },
+    {
+      "tag": "meta",
+      "property": "og:updated_time",
+      "content": "2026-12-03T04:06:18+00:00"
+    },
+    {
+      "tag": "meta",
+      "property": "og:image",
+      "content": "https://transcy.io/wp-content/uploads/2026/03/shopify-translation-app-transcy.jpg"
+    },
+    {
+      "tag": "meta",
+      "property": "og:image:secure_url",
+      "content": "https://transcy.io/wp-content/uploads/2026/03/shopify-translation-app-transcy.jpg"
+    },
+    {
+      "tag": "meta",
+      "property": "og:image:width",
+      "content": "1600"
+    },
+    {
+      "tag": "meta",
+      "property": "og:image:height",
+      "content": "900"
+    },
+    {
+      "tag": "meta",
+      "property": "og:image:alt",
+      "content": "shopify-translation-app-transcy"
+    },
+    {
+      "tag": "meta",
+      "property": "og:image:type",
+      "content": "image/jpeg"
+    },
+    {
+      "tag": "meta",
+      "name": "twitter:card",
+      "content": "summary_large_image"
+    },
+    {
+      "tag": "meta",
+      "name": "twitter:title",
+      "content": "Transcy: Shopify Translation App"
+    },
+    {
+      "tag": "meta",
+      "name": "twitter:description",
+      "content": "Translate your Shopify store into any language and currency with the best Shopify translation app – featuring AI translation, multilingual SEO, and currency conversion."
+    },
+    {
+      "tag": "meta",
+      "name": "twitter:image",
+      "content": "https://transcy.io/wp-content/uploads/2026/03/shopify-translation-app-transcy.jpg"
+    },
+    {
+      "tag": "meta",
+      "name": "twitter:label1",
+      "content": "Written by"
+    },
+    {
+      "tag": "meta",
+      "name": "twitter:data1",
+      "content": "Transcy"
+    },
+    {
+      "tag": "meta",
+      "name": "twitter:label2",
+      "content": "Time to read"
+    },
+    {
+      "tag": "meta",
+      "name": "twitter:data2",
+      "content": "Less than a minute"
+    },
+    {
+      "tag": "meta",
+      "name": "msvalidate.01",
+      "content": "2FE66D0F9E7CE1C17B33D2A045FA7078"
+    },
+    {
+      "tag": "meta",
+      "name": "generator",
+      "content": "WordPress 7.1.5"
+    },
+    {
+      "tag": "meta",
+      "name": "msapplication-TileImage",
+      "content": "https://transcy.io/wp-content/uploads/2024/05/cropped-Transcy-Light-2-270x270.png"
+    }
+  ]
+}
