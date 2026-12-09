@@ -44,20 +44,16 @@ header{border-bottom:1px solid var(--c-border)}
 
 .btn{display:inline-block;border:0;border-radius:var(--radius-sm);background:var(--c-brand-ink);color:var(--c-on-brand);font:inherit;font-weight:700;padding:.8rem 1.4rem;text-decoration:none;cursor:pointer;text-align:center}
 .btn:hover{background-image:linear-gradient(var(--c-press),var(--c-press))}
-.btn:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid var(--c-brand);outline-offset:2px}
+.btn:focus-visible,input:focus-visible{outline:3px solid var(--c-brand);outline-offset:2px}
 .btn-sm{padding:.55rem 1rem;font-size:.95rem}
 
 .hero{padding:clamp(2.5rem,8vw,5rem) 0 clamp(2.5rem,8vw,4.5rem);background:linear-gradient(180deg,var(--c-brand-soft),var(--c-bg));text-align:center}
-.featured{display:inline-flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:.35rem;font-size:.85rem;color:var(--c-muted);background:var(--c-bg);border:1px solid var(--c-brand-line);border-radius:var(--radius);padding:.35rem .9rem;margin:0 0 1rem}
-.featured svg{width:16px;height:16px;fill:var(--c-shopify)}
-.featured strong{color:var(--c-shopify);font-size:.95rem}
-.featured .brand{display:inline-flex;align-items:center;gap:.25rem;white-space:nowrap}
+.featured{display:inline-flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:.35rem;font-size:.85rem;font-weight:600;color:var(--c-heading);background:var(--c-bg);border:1px solid var(--c-brand-line);border-radius:var(--radius);padding:.35rem .9rem;margin:0 0 1rem}
+.featured svg{width:16px;height:16px;color:var(--c-shopify)}
 h1{font-size:clamp(2.1rem,8vw,3.75rem);line-height:1.1;letter-spacing:-.02em;margin:0 auto 1rem;max-width:14ch}
-.lead{font-size:clamp(1.05rem,3.5vw,1.2rem);color:var(--c-muted);max-width:40rem;margin:0 auto 1rem}
-.trust{display:flex;justify-content:center;align-items:center;gap:.4rem;font-size:.9rem;font-weight:600;color:var(--c-heading);margin:0 0 1.5rem}
-.trust svg{width:18px;height:18px;color:var(--c-shopify)}
-.hero .note{font-size:.9rem;color:var(--c-muted);margin:.75rem 0 0}
-.rating{font-size:.9rem;color:var(--c-muted);margin:.25rem 0 0}
+.lead{font-size:clamp(1.05rem,3.5vw,1.2rem);color:var(--c-muted);max-width:40rem;margin:0 auto 2.5rem}
+.hero .note{font-size:.9rem;color:var(--c-muted);margin:.5rem 0 0}
+.rating{font-size:.9rem;color:var(--c-muted);margin:1.5rem 0 0}
 .stars{color:var(--c-star);letter-spacing:.1em}
 /* Hero visual: 5 frames of one product page, each in another language, crossfading in a 15 s loop */
 .hero-visual{position:relative;width:min(100%,360px);aspect-ratio:360/528;margin:2.5rem auto 0;border-radius:16px;box-shadow:0 12px 32px var(--c-card-shadow)}
@@ -72,7 +68,6 @@ h1{font-size:clamp(2.1rem,8vw,3.75rem);line-height:1.1;letter-spacing:-.02em;mar
 @media (min-width:56em){
   .hero .wrap{display:grid;grid-template-columns:1fr 360px;gap:3rem;align-items:center;text-align:left}
   .hero h1,.hero .lead{margin-left:0}
-  .trust{justify-content:flex-start}
   .hero-visual{margin:0}
 }
 
@@ -82,47 +77,19 @@ h2{font-size:clamp(1.6rem,5.5vw,2.25rem);line-height:1.2;letter-spacing:-.01em;m
 .alt{background:var(--c-bg-alt)}
 .card{background:var(--c-bg);border:1px solid var(--c-border);border-radius:var(--radius);padding:1.5rem}
 
-.proof{padding:2.5rem 0;border-bottom:1px solid var(--c-border)}
-.stats{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(2,1fr);gap:1.25rem;text-align:center}
-.stats b{display:block;font-size:clamp(1.6rem,5vw,2rem);line-height:1.2;color:var(--c-heading)}
-.stats span{font-size:.9rem;color:var(--c-muted)}
-.stores-label{text-align:center;font-size:.85rem;color:var(--c-muted);margin:2rem 0 .5rem}
-.stores{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;justify-content:center;gap:.5rem 1.75rem;font-weight:800;color:var(--c-muted);letter-spacing:.02em}
-@media (min-width:56em){.stats{grid-template-columns:repeat(4,1fr)}}
-
 .benefits{display:grid;gap:1.25rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr))}
 .icon{width:44px;height:44px;border-radius:10px;background:var(--c-brand-soft);color:var(--c-brand-ink);display:grid;place-items:center;margin-bottom:1rem}
 .card h3{font-size:1.2rem;margin:0 0 .5rem}
 .card p{margin:0;color:var(--c-muted)}
 
-.week{list-style:none;padding:0;margin:0;display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr))}
-.week li{background:var(--c-bg);border:1px solid var(--c-border);border-radius:var(--radius);padding:1.25rem}
-.week .day{display:block;font-weight:800;color:var(--c-brand-ink);margin-bottom:.35rem}
-.week li:last-child{border:2px solid var(--c-brand)}
-
-.langs{list-style:none;padding:0;margin:0 auto;max-width:56rem;display:flex;flex-wrap:wrap;justify-content:center;gap:.6rem}
-.langs li{border:1px solid var(--c-border);border-radius:999px;padding:.35rem .9rem;background:var(--c-bg);font-weight:600;color:var(--c-heading)}
-
-.reviews{display:grid;gap:1.25rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr))}
-.reviews figure{margin:0}
-.reviews blockquote{margin:.5rem 0 1rem;color:var(--c-text)}
-.reviews blockquote p{color:var(--c-text)}
-.reviews figcaption{font-size:.9rem;color:var(--c-muted)}
-
-.faq{max-width:44rem;margin:0 auto;display:grid;gap:.75rem}
-.faq details{background:var(--c-bg);border:1px solid var(--c-border);border-radius:var(--radius);padding:1rem 1.25rem}
-.faq summary{font-weight:700;color:var(--c-heading);cursor:pointer}
-.faq details p{margin:.5rem 0 0;color:var(--c-muted)}
-
-.split{display:grid;gap:2rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));align-items:start}
+.split{display:grid;gap:2rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));align-items:center;max-width:52rem;margin:0 auto}
 .price{border:2px solid var(--c-brand);box-shadow:0 10px 30px var(--c-brand-shadow)}
 .plan{font-weight:700;color:var(--c-brand-ink);text-transform:uppercase;letter-spacing:.06em;font-size:.85rem;margin:0}
 .amount{font-size:3rem;font-weight:800;line-height:1;margin:.5rem 0 .25rem}
 .amount small{font-size:1rem;font-weight:500;color:var(--c-muted)}
-.price ul{list-style:none;padding:0;margin:1.25rem 0 1.5rem}
+.price ul{list-style:none;padding:0;margin:1.25rem 0 0}
 .price li{padding:.4rem 0 .4rem 1.75rem;position:relative}
 .price li::before{content:"";position:absolute;left:0;top:.85rem;width:1rem;height:.5rem;border-left:3px solid var(--c-brand);border-bottom:3px solid var(--c-brand);transform:rotate(-45deg) translateY(-50%)}
-.price .btn{width:100%}
 
 form h3{margin:0 0 1.25rem;font-size:1.3rem}
 .field{margin-bottom:1rem}
@@ -151,10 +118,9 @@ footer{border-top:1px solid var(--c-border);padding:2rem 0;color:var(--c-muted);
   <section class="hero">
     <div class="wrap">
       <div>
-        <p class="featured">The only localization solution featured by <span class="brand"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15.337 23.979l7.216-1.561s-2.604-17.613-2.625-17.73c-.018-.116-.114-.192-.211-.192s-1.929-.136-1.929-.136-1.275-1.274-1.439-1.411c-.045-.037-.075-.057-.121-.074l-.914 21.104h.023zM11.71 11.305s-.81-.424-1.774-.424c-1.447 0-1.504.906-1.504 1.141 0 1.232 3.24 1.715 3.24 4.629 0 2.295-1.44 3.76-3.406 3.76-2.354 0-3.54-1.465-3.54-1.465l.646-2.086s1.245 1.066 2.28 1.066c.675 0 .975-.545.975-.932 0-1.619-2.654-1.694-2.654-4.359-.034-2.237 1.571-4.416 4.827-4.416 1.257 0 1.875.361 1.875.361l-.945 2.715-.02.01zM11.17.83c.136 0 .271.038.405.135-.984.465-2.064 1.639-2.508 3.992-.656.213-1.293.405-1.889.578C7.697 3.75 8.951.84 11.17.84V.83zm1.235 2.949v.135c-.754.232-1.583.484-2.394.736.466-1.777 1.333-2.645 2.085-2.971.193.501.309 1.176.309 2.1zm.539-2.234c.694.074 1.141.867 1.429 1.755-.349.114-.735.231-1.158.366v-.252c0-.752-.096-1.371-.271-1.871v.002zm2.992 1.289c-.02 0-.06.021-.078.021s-.289.075-.714.21c-.423-1.233-1.176-2.37-2.508-2.37h-.115C12.135.209 11.669 0 11.265 0 8.159 0 6.675 3.877 6.21 5.846c-1.194.365-2.063.636-2.16.674-.675.213-.694.232-.772.87-.075.462-1.83 14.063-1.83 14.063L15.009 24l.927-21.166z"/></svg><strong>Shopify</strong></span></p>
+        <p class="featured"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12l3 6-9 12L3 9z"/><path d="M3 9h18M9 3l3 18M15 3l-3 18"/></svg>Built for Shopify</p>
         <h1>Sell in 30 languages by Friday</h1>
         <p class="lead">Versalo translates your whole Shopify store into 30 languages in minutes. One click, and buyers abroad see your products, pages and checkout in their own language and currency.</p>
-        <p class="trust"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12l3 6-9 12L3 9z"/><path d="M3 9h18M9 3l3 18M15 3l-3 18"/></svg>Built for Shopify</p>
         <a class="btn" href="#signup">Translate my store</a>
         <p class="note">Starter plan $19/month · Cancel anytime</p>
         <p class="rating"><span class="stars" aria-hidden="true">★★★★★</span> 4.9/5 from 1,240 store owners</p>
@@ -169,102 +135,25 @@ footer{border-top:1px solid var(--c-border);padding:2rem 0;color:var(--c-muted);
     </div>
   </section>
 
-  <section class="proof" aria-label="Versalo in numbers">
-    <div class="wrap">
-      <ul class="stats">
-        <li><b>30</b><span>languages in one plan</span></li>
-        <li><b>1 click</b><span>translates the whole store</span></li>
-        <li><b>4 minutes</b><span>average setup time</span></li>
-        <li><b>12,400+</b><span>Shopify stores sell abroad with Versalo</span></li>
-      </ul>
-      <p class="stores-label">Stores selling abroad with Versalo</p>
-      <ul class="stores">
-        <li>Lumen &amp; Wick</li>
-        <li>Tidewell Surf</li>
-        <li>Verdeluz Ceramics</li>
-        <li>Nordhaus Wool</li>
-        <li>Maison Brumelle</li>
-      </ul>
-    </div>
-  </section>
-
   <section aria-labelledby="benefits-title">
     <div class="wrap">
-      <h2 id="benefits-title">From one click to 30 languages</h2>
+      <h2 id="benefits-title">Why choose us</h2>
       <div class="benefits">
         <article class="card">
-          <div class="icon" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/></svg></div>
-          <h3>The whole store in one click</h3>
-          <p>Products, collections, pages, checkout and emails are translated in one run, in minutes. New products are translated as soon as you add them.</p>
-        </article>
-        <article class="card">
-          <div class="icon" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg></div>
-          <h3>30 languages your buyers read</h3>
-          <p>Español, Français, Deutsch, 日本語, Português and 25 more. Buyers pick their language and currency in a switcher on every page.</p>
+          <div class="icon" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9z"/><path d="M19 17v4M17 19h4"/></svg></div>
+          <h3>Translations that sound like you</h3>
+          <p>Versalo uses several AI engines and learns your tone and product terms, so every language reads as if you wrote it. Edit any line when you want to.</p>
         </article>
         <article class="card">
           <div class="icon" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg></div>
-          <h3>Found on Google in 30 languages</h3>
-          <p>Each language gets its own pages, titles and descriptions, so buyers abroad find your products when they search in their language.</p>
+          <h3>Found on Google in every language</h3>
+          <p>Translated URLs, titles, meta tags and hreflang are set up for you, so buyers find your products when they search in their own language.</p>
         </article>
-      </div>
-    </div>
-  </section>
-
-  <section class="alt" aria-labelledby="week-title">
-    <div class="wrap">
-      <h2 id="week-title">Your week with Versalo</h2>
-      <ol class="week">
-        <li><span class="day">Monday</span>Install Versalo in your Shopify admin.</li>
-        <li><span class="day">Tuesday</span>Pick your languages and press Translate. The whole store is translated in minutes.</li>
-        <li><span class="day">Wednesday</span>Review any line in the editor. Your edits stay when the store updates.</li>
-        <li><span class="day">Thursday</span>Turn on the language and currency switcher.</li>
-        <li><span class="day">Friday</span>Your store sells in 30 languages.</li>
-      </ol>
-    </div>
-  </section>
-
-  <section aria-labelledby="langs-title">
-    <div class="wrap">
-      <h2 id="langs-title">30 languages, all in the Starter plan</h2>
-      <ul class="langs">
-        <li lang="es">Español</li><li lang="fr">Français</li><li lang="de">Deutsch</li><li lang="it">Italiano</li><li lang="pt">Português</li><li lang="nl">Nederlands</li><li lang="pl">Polski</li><li lang="sv">Svenska</li><li lang="da">Dansk</li><li lang="no">Norsk</li><li lang="fi">Suomi</li><li lang="cs">Čeština</li><li lang="hu">Magyar</li><li lang="ro">Română</li><li lang="bg">Български</li><li lang="el">Ελληνικά</li><li lang="tr">Türkçe</li><li lang="uk">Українська</li><li lang="ar" dir="rtl">العربية</li><li lang="he" dir="rtl">עברית</li><li lang="hi">हिन्दी</li><li lang="ja">日本語</li><li lang="ko">한국어</li><li lang="zh-Hans">简体中文</li><li lang="zh-Hant">繁體中文</li><li lang="th">ไทย</li><li lang="vi">Tiếng Việt</li><li lang="id">Bahasa Indonesia</li><li lang="ms">Bahasa Melayu</li><li lang="fil">Filipino</li>
-      </ul>
-    </div>
-  </section>
-
-  <section class="alt" aria-labelledby="reviews-title">
-    <div class="wrap">
-      <h2 id="reviews-title">Stores that went live by Friday</h2>
-      <div class="reviews">
-        <figure class="card">
-          <span class="stars" role="img" aria-label="5 out of 5 stars">★★★★★</span>
-          <blockquote><p>We installed Versalo on Monday and had our first order from Lyon on Friday.</p></blockquote>
-          <figcaption>Marta, Lumen &amp; Wick, Portugal · 4 months on Versalo</figcaption>
-        </figure>
-        <figure class="card">
-          <span class="stars" role="img" aria-label="5 out of 5 stars">★★★★★</span>
-          <blockquote><p>Our buyers in Japan now read every product page and the checkout in Japanese. Orders from Japan doubled in two months.</p></blockquote>
-          <figcaption>Daniel, Tidewell Surf, Australia · 7 months on Versalo</figcaption>
-        </figure>
-        <figure class="card">
-          <span class="stars" role="img" aria-label="5 out of 5 stars">★★★★★</span>
-          <blockquote><p>Setup took 4 minutes. Every new product is in 30 languages the moment we add it.</p></blockquote>
-          <figcaption>Sofia, Verdeluz Ceramics, Mexico · 1 year on Versalo</figcaption>
-        </figure>
-      </div>
-    </div>
-  </section>
-
-  <section aria-labelledby="faq-title">
-    <div class="wrap">
-      <h2 id="faq-title">Questions</h2>
-      <div class="faq">
-        <details><summary>How long does it take to translate my Shopify store?</summary><p>One click starts it, and most stores are translated in minutes. You can sell in 30 languages the same week.</p></details>
-        <details><summary>Which languages does Versalo support?</summary><p>30 languages, including Spanish, French, German, Japanese, Chinese, Arabic and Hindi.</p></details>
-        <details><summary>Can I edit a translation?</summary><p>Yes. Open any line in the editor and change it. Your edit stays when the store updates.</p></details>
-        <details><summary>Do prices show in my buyer's currency?</summary><p>Yes. The price changes with the language, in the currency of the buyer.</p></details>
-        <details><summary>Can I cancel?</summary><p>Yes. Starter is $19/month and you can cancel anytime.</p></details>
+        <article class="card">
+          <div class="icon" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-3-6.7L21 8"/><path d="M21 3v5h-5"/></svg></div>
+          <h3>New products translated automatically</h3>
+          <p>Add a product or change a price, and Versalo translates it into all 30 languages at once. No exports and no spreadsheets.</p>
+        </article>
       </div>
     </div>
   </section>
@@ -284,7 +173,6 @@ footer{border-top:1px solid var(--c-border);padding:2rem 0;color:var(--c-muted);
             <li>Pages for Google in every language</li>
             <li>Cancel anytime</li>
           </ul>
-          <a class="btn" href="#name">Choose Starter</a>
         </div>
 
         <div class="card">

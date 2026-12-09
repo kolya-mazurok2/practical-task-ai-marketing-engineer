@@ -4,7 +4,7 @@ const fs = require('fs');
 const path = require('path');
 const copy = JSON.parse(fs.readFileSync(path.join(__dirname, '../copy/versalo.json'), 'utf8'));
 const OUT = process.env.SHOTS || __dirname;
-const BASE = process.env.BASE || BASE;
+const BASE = process.env.BASE || 'http://localhost:8765/';
 const results = [];
 const check = (name, ok, detail) => results.push(`${ok ? 'PASS' : 'FAIL'}  ${name}${detail ? '  (' + detail + ')' : ''}`);
 

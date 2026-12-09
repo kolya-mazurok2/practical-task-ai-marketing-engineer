@@ -79,3 +79,11 @@ Each mistake goes here when it is found, with the check that caught it.
 **How we caught it:** a DNS lookup against 8.8.8.8, then a log of every response the PageSpeed page received (test T-017).
 **Fix:** the official score is to be taken in a normal browser; Lighthouse on the live URL stands in until then (test T-015).
 **Prompt:** Not yet known.
+
+### M-009 · 2026-12-09 · Claude Code
+
+**What the AI produced:** an edit to the page check script so it could run against the live URL: `const BASE = process.env.BASE || BASE;`
+**What was wrong:** a find-and-replace also changed the default value, so the script crashed whenever BASE was not set. The live run worked only because BASE was set.
+**How we caught it:** the next local run stopped with "Cannot access 'BASE' before initialization".
+**Fix:** the default is back to the local address.
+**Prompt:** Not yet known.

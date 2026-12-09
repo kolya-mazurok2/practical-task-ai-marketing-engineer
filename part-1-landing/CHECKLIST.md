@@ -29,7 +29,7 @@ Marks: `[x]` done and checked · `[ ]` open · **ask first** = external effect, 
 All items exist in index.html. A box is checked after a read of the code against the exact words of the brief.
 
 - [x] One h1, text exactly: Sell in 30 languages by Friday (local, T-011)
-- [x] Three benefit blocks with our own copy: "The whole store in one click", "30 languages your buyers read", "Found on Google in 30 languages" (local, T-011)
+- [x] Three benefit blocks with our own copy, under "Why choose us": "Translations that sound like you", "Found on Google in every language", "New products translated automatically" (local, T-018)
 - [x] Pricing card: plan "Starter", price "$19/month". (local, T-011)
 - [x] Signup form with a name field and an email field, each with a label. (local, T-011)
 - [x] Empty name: an error shows next to the name field. (local, T-011)
