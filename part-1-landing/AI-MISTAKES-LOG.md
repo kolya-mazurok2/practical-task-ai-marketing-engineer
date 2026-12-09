@@ -71,3 +71,11 @@ Each mistake goes here when it is found, with the check that caught it.
 **How we caught it:** the page check compares every line of the copy data with the page; the labels did not match (test T-011).
 **Fix:** the copy data now holds the labels as they are in the frames.
 **Prompt:** Not yet known.
+
+### M-008 · 2026-12-09 · Claude Code
+
+**What the AI produced:** a diagnosis of why pagespeed.web.dev showed "Unable to resolve" for the live URL: Google's DNS did not see the new github.io host yet.
+**What was wrong:** Google's DNS (8.8.8.8) resolved the host, and the second try failed the same way. The network log showed the real cause: pagespeed.web.dev answered the headless browser with a 429 block page for automated traffic.
+**How we caught it:** a DNS lookup against 8.8.8.8, then a log of every response the PageSpeed page received (test T-017).
+**Fix:** the official score is to be taken in a normal browser; Lighthouse on the live URL stands in until then (test T-015).
+**Prompt:** Not yet known.

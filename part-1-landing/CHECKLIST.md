@@ -11,8 +11,8 @@ Marks: `[x]` done and checked · `[ ]` open · **ask first** = external effect, 
 
 ## 1. Decisions (owner)
 
-- [ ] Host: Vercel, Netlify, GitHub Pages or Cloudflare Pages.
-- [ ] Public URL. It sets the canonical link, og:url and og:image.
+- [x] Host: GitHub Pages, from part-1-landing/site with a GitHub Actions workflow. The Vercel, Netlify and Cloudflare CLIs are not installed; the GitHub CLI is signed in.
+- [x] Public URL: https://kolya-mazurok2.github.io/practical-task-ai-marketing-engineer/ It sets the canonical link, og:url and og:image.
 - [x] Repository: https://github.com/kolya-mazurok2/practical-task-ai-marketing-engineer (owner, 2026-12-09). On 2026-12-09 it answers without a login and has no branches. It holds the whole project (owner, 2026-12-09); the page deploys from part-1-landing/site.
 - [ ] How the result goes to the reviewers: Not yet known.
 
@@ -44,7 +44,7 @@ All items exist in index.html. A box is checked after a read of the code against
 - [x] Meta description (local, T-011)
 - [x] og:title, og:description, og:image (absolute URL) (local, T-011)
 - [x] Canonical link (local, T-011)
-- [ ] Canonical, og:url and og:image point to the public URL from section 1. Today they point to versalo-landing.vercel.app.
+- [x] Canonical, og:url and og:image point to the public URL from section 1 (live, T-014).
 
 ## 5. Local checks
 
@@ -54,20 +54,20 @@ All items exist in index.html. A box is checked after a read of the code against
 
 ## 6. Publish
 
-- [ ] **ask first** `git init`, first commit.
-- [ ] **ask first** Create the public repository and push.
-- [ ] **ask first** Connect the host to the repository and deploy.
-- [ ] **ask first** Update the URLs from section 4 and the "Live" line in README.md, push again.
+- [x] **ask first** `git init`, first commit. Done 2026-12-09 on the owner's "go do all steps".
+- [x] **ask first** Create the public repository and push. Pushed to main; the repository was created by the owner.
+- [x] **ask first** Connect the host to the repository and deploy. GitHub Pages set to the Actions workflow; first run deployed in 14 s.
+- [x] **ask first** Update the URLs from section 4 and the "Live" line in README.md, push again. The URLs were set before the first push.
 
 ## 7. Acceptance on the live URL
 
-- [ ] The page opens over HTTPS with status 200.
-- [ ] Every item of sections 3 and 4 passes on the live page.
-- [ ] The og:image URL returns status 200.
-- [ ] 390 px width with no sideways scrolling on the live page.
-- [ ] pagespeed.web.dev, mobile, performance 90 or more. Score: Not yet known. Date of the run: Not yet known.
+- [x] The page opens over HTTPS with status 200 (T-013).
+- [x] Every item of sections 3 and 4 passes on the live page (T-014).
+- [x] The og:image URL returns status 200 (T-013).
+- [x] 390 px width with no sideways scrolling on the live page (T-014).
+- [ ] pagespeed.web.dev, mobile, performance 90 or more. Score: Not yet known; automated runs are blocked (T-016, T-017). Lighthouse on the live URL: 100 in 3 runs (T-015). **owner**: run it in a normal browser.
 - [ ] Definition of Done in build-rules.md: all 10 items pass. Mobile median of 5 runs: Not yet known. Desktop median of 5 runs: Not yet known.
-- [ ] The repository is public and opens without a login.
+- [x] The repository is public and opens without a login (status 200 without a login, 2026-12-09).
 - [ ] **ask first** Send the live URL and the repository link to the reviewers.
 
 ## 8. Keep online
@@ -97,8 +97,8 @@ Languages: EN, ES, FR, DE, JA.
 ## 11. Answers
 
 - [ ] Prompts from this session and the 3 earlier sessions copied into PROMPT-LOG.md, word for word.
-- [ ] 1.1 The address of the live page.
-- [ ] 1.2 The address of the public repository.
+- [x] 1.1 The address of the live page: https://kolya-mazurok2.github.io/practical-task-ai-marketing-engineer/
+- [x] 1.2 The address of the public repository: https://github.com/kolya-mazurok2/practical-task-ai-marketing-engineer
 - [ ] 1.3 The 3 prompts that mattered most, pasted as written, from PROMPT-LOG.md.
 - [ ] 1.4 One thing the AI got wrong and how we caught it, from AI-MISTAKES-LOG.md.
 - [ ] 1.5 How we tested the page before sending it, from TEST-LOG.md.

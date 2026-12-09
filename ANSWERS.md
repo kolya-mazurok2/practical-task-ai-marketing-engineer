@@ -10,28 +10,30 @@ Marks: `[x]` done and checked · `[~]` draft or done but not checked · `[ ]` no
 
 | # | Item | State | Note |
 |---|---|---|---|
-| 1.R1 | Headline, exactly: Sell in 30 languages by Friday | [~] | Passes on the local page (T-011); live URL not checked |
-| 1.R2 | Three benefit blocks, our own copy | [~] | New copy on the page, passes locally (T-011); live URL not checked |
-| 1.R3 | Pricing card: Starter, $19/month | [~] | Passes on the local page (T-011); live URL not checked |
-| 1.R4 | Form: name and email, error next to each field, success without reload | [~] | Passes on the local page (T-011); live URL not checked |
-| 1.R5 | On success, exactly: `window.dataLayer.push({event: "generate_lead", plan: "starter"})` | [~] | Passes on the local page: one push per signup (T-011); live URL not checked |
-| 1.R6 | Title, meta description, og:title, og:description, og:image, canonical | [~] | All 6 present with the new copy (T-011); canonical, og:url and og:image point to someone else's app until the live URL exists |
-| 1.R7 | 390 px wide, no sideways scrolling | [~] | Local page with the hero visual: scrollWidth 390 (T-006); live URL not checked |
-| 1.R8 | Mobile PageSpeed 90 or more | [~] | Local Lighthouse mobile 100 with the new copy (T-012); PageSpeed on the live URL not run |
-| 1.R9 | Published free, code in a public repository | [ ] | Repository given, whole project to be pushed; nothing pushed |
-| 1.R10 | Kept online until they reply | [ ] | |
+| 1.R1 | Headline, exactly: Sell in 30 languages by Friday | [x] | Passes on the live URL (T-014) |
+| 1.R2 | Three benefit blocks, our own copy | [x] | Passes on the live URL (T-014) |
+| 1.R3 | Pricing card: Starter, $19/month | [x] | Passes on the live URL (T-014) |
+| 1.R4 | Form: name and email, error next to each field, success without reload | [x] | Passes on the live URL (T-014) |
+| 1.R5 | On success, exactly: `window.dataLayer.push({event: "generate_lead", plan: "starter"})` | [x] | Passes on the live URL (T-014) |
+| 1.R6 | Title, meta description, og:title, og:description, og:image, canonical | [x] | Passes on the live URL (T-014) |
+| 1.R7 | 390 px wide, no sideways scrolling | [x] | Passes on the live URL (T-014) |
+| 1.R8 | Mobile PageSpeed 90 or more | [~] | Lighthouse mobile on the live URL: 100 in 3 runs (T-015). pagespeed.web.dev blocks automated runs (T-016, T-017); **owner** runs it in a normal browser |
+| 1.R9 | Published free, code in a public repository | [x] | GitHub Pages; the whole project is on GitHub, public, opens without a login |
+| 1.R10 | Kept online until they reply | [~] | Online since 2026-12-09 |
 
 ## Answers
 
 ### 1.1 The address of your live page.
 
-**State:** [ ]
+**State:** [x] live, 27 of 27 checks pass on it (T-014)
 
-Not yet known.
+```
+https://kolya-mazurok2.github.io/practical-task-ai-marketing-engineer/
+```
 
 ### 1.2 The address of your public code repository.
 
-**State:** [~] the repository exists and is empty; the whole project goes there; nothing pushed yet
+**State:** [x] pushed, public, opens without a login
 
 ```
 https://github.com/kolya-mazurok2/practical-task-ai-marketing-engineer
@@ -53,9 +55,11 @@ The AI drafted the competitor research from screenshots and page text and got 5 
 
 ### 1.5 How you tested the page before sending it.
 
-**State:** [ ] answer not written; 12 local tests so far in the test log (T-001 to T-012)
+**State:** [~] draft from the test log (T-001 to T-017); the pagespeed.web.dev score is to be added by the owner
 
-Not yet known.
+```
+I tested with scripts and by eye, first on the local page and then again on the live URL. A Playwright script checks the brief line by line: one h1 with the exact headline, three benefit blocks, Starter at $19/month, the six head tags, an error next to the field for an empty name, an empty email and four invalid emails (test, a@b, a@b.c, name@store), and a valid signup that shows the success message without a reload and pushes exactly one {event: "generate_lead", plan: "starter"} to the dataLayer. It also checks the page at 390 px in all three form states for sideways scrolling, and that every line of the copy file is on the page. 27 of 27 checks pass on the live URL. Lighthouse mobile on the live URL scored 100 in three runs. The five translated hero frames were checked by translating each one back into English, which caught a word the AI had added to the Japanese text. Screenshots at 390 and 1440 px caught a clipped shadow around the hero card.
+```
 
 ### 2.1 Every problem you see, one per line: what is wrong and why it matters.
 
