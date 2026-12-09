@@ -96,7 +96,7 @@ Languages: EN, ES, FR, DE, JA.
 
 ## 11. Answers
 
-- [ ] Prompts from this session and the 3 earlier sessions copied into PROMPT-LOG.md, word for word.
+- [x] Prompts from this session and the 3 earlier sessions copied into PROMPT-LOG.md, word for word. 35 prompts, P-001 to P-035.
 - [x] 1.1 The address of the live page: https://kolya-mazurok2.github.io/practical-task-ai-marketing-engineer/
 - [x] 1.2 The address of the public repository: https://github.com/kolya-mazurok2/practical-task-ai-marketing-engineer
 - [ ] 1.3 The 3 prompts that mattered most, pasted as written, from PROMPT-LOG.md.
