@@ -82,6 +82,34 @@ const check = (name, ok, detail) => results.push(`${ok ? 'PASS' : 'FAIL'}  ${nam
   check('390 px, success shown', (await sw()) <= 390, String(await sw()));
   await p.screenshot({ path: path.join(OUT, 'page-390-success.png') });
 
+  // smooth scroll, inline validation, sticky CTA (fresh page)
+  const q = await c.newPage();
+  await q.goto(BASE, { waitUntil: 'networkidle' });
+  check('smooth scroll on', (await q.evaluate(() => getComputedStyle(document.documentElement).scrollBehavior)) === 'smooth');
+  await q.fill('#email', 'anna@store'); await q.focus('#name');
+  check('inline: invalid email shows its error on leaving the field, before submit', (await q.$eval('#email-error', e => e.textContent)) === 'Enter a valid email, for example you@store.com.');
+  await q.focus('#email'); await q.type('#email', '.com');
+  const live = await q.evaluate(() => [document.getElementById('email-error').textContent, document.getElementById('email').classList.contains('is-valid')]);
+  check('inline: the error clears while typing once the email is valid, with a valid mark', live[0] === '' && live[1], JSON.stringify(live));
+  await q.focus('#name'); await q.type('#name', 'Anna'); await q.focus('#email');
+  check('inline: a filled name gets a valid mark on leaving the field', await q.$eval('#name', e => e.classList.contains('is-valid')));
+  await q.fill('#name', ''); await q.focus('#email');
+  check('inline: a name emptied by the user shows its error on leaving the field', (await q.$eval('#name-error', e => e.textContent)) === 'Enter your name.');
+  const fresh = await c.newPage();
+  await fresh.goto(BASE, { waitUntil: 'networkidle' });
+  await fresh.focus('#name'); await fresh.focus('#email'); await fresh.focus('#name');
+  check('inline: untouched empty fields show no error on leaving them', (await fresh.evaluate(() => document.getElementById('name-error').textContent + document.getElementById('email-error').textContent)) === '');
+  const bar = async (pg) => pg.evaluate(() => document.getElementById('sticky-cta').classList.contains('is-on'));
+  const go = async (pg, sel) => { await pg.evaluate(s => { const y = s === 'top' ? 0 : document.querySelector(s).getBoundingClientRect().top + scrollY - 100; window.scrollTo({ top: y, behavior: 'instant' }); }, sel); await pg.waitForTimeout(400); };
+  await go(q, 'top');
+  check('sticky CTA off while the hero button is on screen', !(await bar(q)));
+  await go(q, '#benefits-title');
+  check('sticky CTA on between the hero and the signup section', await bar(q));
+  check('390 px with the sticky CTA on', (await q.evaluate(() => document.documentElement.scrollWidth)) <= 390);
+  await q.screenshot({ path: path.join(OUT, 'page-390-sticky.png') });
+  await go(q, '#signup');
+  check('sticky CTA off while the signup section is on screen', !(await bar(q)));
+
   // full-page screenshots
   await p.goto(BASE, { waitUntil: 'networkidle' });
   await p.screenshot({ path: path.join(OUT, 'page-390-full.png'), fullPage: true });
@@ -89,6 +117,10 @@ const check = (name, ok, detail) => results.push(`${ok ? 'PASS' : 'FAIL'}  ${nam
   const dp = await d.newPage();
   await dp.goto(BASE, { waitUntil: 'networkidle' });
   check('1440 px, no sideways scrolling', (await dp.evaluate(() => document.documentElement.scrollWidth)) <= 1440);
+  await dp.evaluate(() => { const t = document.getElementById('benefits-title'); window.scrollTo({ top: t.getBoundingClientRect().top + scrollY - 100, behavior: 'instant' }); });
+  await dp.waitForTimeout(400);
+  check('desktop: no sticky CTA', (await dp.evaluate(() => getComputedStyle(document.getElementById('sticky-cta')).display)) === 'none');
+  await dp.evaluate(() => window.scrollTo({ top: 0, behavior: 'instant' }));
   await dp.screenshot({ path: path.join(OUT, 'page-1440-full.png'), fullPage: true });
   await b.close();
   console.log(results.join('\n'));

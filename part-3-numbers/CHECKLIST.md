@@ -31,5 +31,5 @@ Marks: `[x]` done and checked · `[ ]` open · **owner** = the owner does it.
 - [x] For each cause, the number it affects: Google Ads 120, GA4 45 or database 52.
 - [x] For each cause, the fix.
 - [x] How we would check that the fixes worked.
-- [ ] **owner** Answer 3.1 read and approved.
+- [x] **owner** Answer 3.1 read and approved: "approved", 2026-12-09.
 - [ ] **owner** Answer 3.1 pasted into the work sample form.

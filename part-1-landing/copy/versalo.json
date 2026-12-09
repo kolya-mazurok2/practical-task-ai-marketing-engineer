@@ -20,6 +20,7 @@
     "hero",
     "benefits",
     "pricing_and_signup",
+    "sticky_cta",
     "footer"
   ],
   "meta": {
@@ -328,6 +329,24 @@
           "note": "{name} is the name from the form, inserted as text"
         }
       }
+    },
+    {
+      "block": "sticky_cta",
+      "cta": {
+        "text": "Translate my store",
+        "supports": [
+          "conversion"
+        ]
+      },
+      "price": {
+        "text": "$19/month",
+        "supports": [
+          "brief",
+          "conversion"
+        ]
+      },
+      "note": "phones only (below 56em); shows after the hero button leaves the screen, hides while the signup section is on screen",
+      "pattern_from": "owner's list: sticky mobile CTA, +252.9% order completion on mobile (Convertica A/B test)"
     },
     {
       "block": "footer",

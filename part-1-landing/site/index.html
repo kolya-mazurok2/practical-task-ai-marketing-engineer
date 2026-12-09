@@ -29,7 +29,8 @@
   --radius:12px;--radius-sm:8px;--space:clamp(1rem,4vw,1.5rem);--max:1080px;
 }
 *,*::before,*::after{box-sizing:border-box}
-html{-webkit-text-size-adjust:100%}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 body{margin:0;font-family:var(--font);color:var(--c-text);background:var(--c-bg);line-height:1.6;overflow-wrap:break-word}
 img,svg{max-width:100%;display:block}
 a{color:var(--c-brand-ink)}
@@ -96,10 +97,19 @@ form h3{margin:0 0 1.25rem;font-size:1.3rem}
 label{display:block;font-weight:600;margin-bottom:.35rem}
 input{width:100%;font:inherit;font-size:1rem;padding:.75rem .9rem;border:1px solid var(--c-input-border);border-radius:var(--radius-sm);background:var(--c-bg);color:var(--c-text)}
 input[aria-invalid="true"]{border-color:var(--c-error);background:var(--c-error-soft)}
+input.is-valid{border-color:var(--c-success);padding-right:2.5rem;background:var(--c-bg) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23047857' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12l5 5L20 7'/%3E%3C/svg%3E") no-repeat right .9rem center/1rem}
 .error{display:block;min-height:1.4em;color:var(--c-error);font-size:.9rem;margin-top:.3rem}
 form .btn{width:100%;margin-top:.25rem}
 .success{background:var(--c-success-soft);border:1px solid var(--c-success-line);color:var(--c-success);border-radius:var(--radius-sm);padding:1rem;font-weight:600}
 .success[hidden]{display:none}
+
+/* Sticky CTA on phones: shows after the hero button leaves the screen, hides while the signup section is on screen */
+.sticky-cta{position:fixed;left:0;right:0;bottom:0;z-index:5;display:flex;align-items:center;gap:1rem;padding:.75rem var(--space) calc(.75rem + env(safe-area-inset-bottom));background:var(--c-bg);border-top:1px solid var(--c-border);box-shadow:0 -6px 20px var(--c-card-shadow);transform:translateY(110%);visibility:hidden;transition:transform .25s ease,visibility 0s linear .25s}
+.sticky-cta.is-on{transform:none;visibility:visible;transition:transform .25s ease}
+.sticky-cta .btn{flex:1}
+.sticky-cta span{font-weight:700;color:var(--c-heading);white-space:nowrap}
+@media (min-width:56em){.sticky-cta{display:none}}
+@media (prefers-reduced-motion:reduce){.sticky-cta,.sticky-cta.is-on{transition:none}}
 
 footer{border-top:1px solid var(--c-border);padding:2rem 0;color:var(--c-muted);font-size:.9rem;text-align:center}
 </style>
@@ -197,6 +207,11 @@ footer{border-top:1px solid var(--c-border);padding:2rem 0;color:var(--c-muted);
   </section>
 </main>
 
+<div class="sticky-cta" id="sticky-cta">
+  <a class="btn" href="#signup">Translate my store</a>
+  <span>$19/month</span>
+</div>
+
 <footer>
   <div class="wrap">© 2026 Versalo. A fictional product.</div>
 </footer>
@@ -206,33 +221,50 @@ footer{border-top:1px solid var(--c-border);padding:2rem 0;color:var(--c-muted);
   var form = document.getElementById('signup-form');
   var success = document.getElementById('signup-success');
   var fields = {
-    name: { input: document.getElementById('name'), error: document.getElementById('name-error') },
-    email: { input: document.getElementById('email'), error: document.getElementById('email-error') }
+    name: { input: document.getElementById('name'), error: document.getElementById('name-error'), dirty: false },
+    email: { input: document.getElementById('email'), error: document.getElementById('email-error'), dirty: false }
   };
   var EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
 
-  function setError(f, msg) {
+  function check(k) {
+    var v = fields[k].input.value.trim();
+    if (k === 'name') return v ? '' : 'Enter your name.';
+    if (!v) return 'Enter your email.';
+    return EMAIL_RE.test(v) ? '' : 'Enter a valid email, for example you@store.com.';
+  }
+
+  function show(k, msg) {
+    var f = fields[k];
     f.error.textContent = msg;
     if (msg) f.input.setAttribute('aria-invalid', 'true');
     else f.input.removeAttribute('aria-invalid');
+    f.input.classList.toggle('is-valid', !msg);
   }
 
-  function validate() {
-    var ok = true;
-    var name = fields.name.input.value.trim();
-    var email = fields.email.input.value.trim();
-    if (!name) { setError(fields.name, 'Enter your name.'); ok = false; }
-    else setError(fields.name, '');
-    if (!email) { setError(fields.email, 'Enter your email.'); ok = false; }
-    else if (!EMAIL_RE.test(email)) { setError(fields.email, 'Enter a valid email, for example you@store.com.'); ok = false; }
-    else setError(fields.email, '');
-    return ok;
-  }
+  ['name', 'email'].forEach(function (k) {
+    var f = fields[k];
+    // check a field when the user leaves it, once they have typed in it
+    f.input.addEventListener('blur', function () {
+      if (f.dirty || f.input.value.trim()) show(k, check(k));
+    });
+    // while typing: clear an error as soon as the value is valid; new errors wait for blur or submit
+    f.input.addEventListener('input', function () {
+      f.dirty = true;
+      var msg = check(k);
+      if (!msg) show(k, '');
+      else if (f.input.getAttribute('aria-invalid')) show(k, msg);
+      else f.input.classList.remove('is-valid');
+    });
+  });
 
   form.addEventListener('submit', function (e) {
     e.preventDefault();
-    if (!validate()) {
-      (fields.name.input.getAttribute('aria-invalid') ? fields.name : fields.email).input.focus();
+    var nameMsg = check('name');
+    var emailMsg = check('email');
+    show('name', nameMsg);
+    show('email', emailMsg);
+    if (nameMsg || emailMsg) {
+      (nameMsg ? fields.name : fields.email).input.focus();
       return;
     }
     window.dataLayer = window.dataLayer || [];
@@ -244,11 +276,21 @@ footer{border-top:1px solid var(--c-border);padding:2rem 0;color:var(--c-muted);
     success.focus();
   });
 
-  ['name', 'email'].forEach(function (k) {
-    fields[k].input.addEventListener('input', function () {
-      if (fields[k].input.getAttribute('aria-invalid')) validate();
-    });
-  });
+  // sticky CTA: on while neither the hero button nor the signup section is on screen
+  var bar = document.getElementById('sticky-cta');
+  var heroBtn = document.querySelector('.hero .btn');
+  var signup = document.getElementById('signup');
+  if ('IntersectionObserver' in window) {
+    var seen = { hero: true, signup: false };
+    new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) { seen[en.target === heroBtn ? 'hero' : 'signup'] = en.isIntersecting; });
+      bar.classList.toggle('is-on', !seen.hero && !seen.signup);
+    }).observe(heroBtn);
+    new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) { seen.signup = en.isIntersecting; });
+      bar.classList.toggle('is-on', !seen.hero && !seen.signup);
+    }).observe(signup);
+  }
 })();
 </script>
 </body>
